@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="generator" content="Κατασκευαστής Τεστ & Quiz 1.12">
+<meta name="generator" content="Κατασκευαστής Τεστ & Quiz 1.15">
 <title>Απλοποιήση με πίνακες Karnaugh</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,700&family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet">
@@ -79,7 +79,7 @@
 .ex-tt th.ex-oc{min-width:90px}
 .ex-tg{width:44px;height:36px;border:1.5px solid var(--inb);border-radius:8px;background:var(--card);font-family:inherit;font-size:17px;font-weight:700;line-height:1;color:var(--ink);cursor:pointer}
 .ex-tg:hover{border-color:var(--qa)}
-.ov{border-top:1.5px solid currentColor;padding-top:1px;display:inline-block;line-height:1.1}
+.ov{border-top:1.5px solid currentColor;padding-top:1px;display:inline-block;line-height:1.1}.ov+.ov{margin-left:2px}
 .ex-conv{display:grid;gap:10px}
 .ex-cr{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;font-size:18px}
 .ex-src{font-variant-numeric:tabular-nums;white-space:nowrap}
@@ -155,7 +155,7 @@
 </head>
 <body>
 <main id="exam"></main>
-<script type="application/json" id="exam-data">{"id":"cwm6q1s56hwwd07f","title":"Απλοποιήση με πίνακες Karnaugh","subject":"Ψηφιακά Συστήματα","grade":"ΒΗΛ","intro":"Κεφάλαιο 3: Ανάλυση και σχεδίαση συνδυαστικών κυκλωμάτων (ελάχιστοι όροι, χάρτες Karnaugh, απλοποίηση).","settings":{"penalty":50,"scale":"20","showScore":true,"duration":0,"date":"","startCode":"","sections":"ΒΗΛ1, ΒΗΛ2, ΒΗΛ3","shuffleQ":true,"shuffleOpt":true,"accent":"#2f3640","accent2":"#6b7785","pinHash":"","layout":"cards","qlayout":"cards","showSol":true,"theme":"light","themeToggle":true,"printBtn":true},"questions":[{"type":"tf","text":"Σε ένα συνδυαστικό κύκλωμα, κάθε χρονική στιγμή οι έξοδοι εξαρτώνται μόνο από τις τιμές των εισόδων την ίδια χρονική στιγμή.","points":1,"answer":true,"retry":false,"id":"0wz5fbl1"},{"type":"mc","text":"Πόσους ελάχιστους όρους έχει μια λογική συνάρτηση 4 μεταβλητών;","points":1,"retry":true,"options":[{"t":"4","c":false},{"t":"8","c":false},{"t":"16","c":true},{"t":"32","c":false}],"id":"3a2ownpy"},{"type":"tf","text":"Στον χάρτη Karnaugh, γειτονικά είναι και τα τετράγωνα που βρίσκονται σε διαγώνιες θέσεις.","points":1,"answer":false,"retry":false,"id":"sfmxo59n"},{"type":"tf","text":"Στον χάρτη Karnaugh τεσσάρων μεταβλητών, τα τετράγωνα m0 και m8 είναι γειτονικά, επειδή ο χάρτης αναδιπλώνεται.","points":1,"answer":true,"retry":false,"id":"47f2ln7i"},{"type":"match","text":"Αντιστοίχισε το πλήθος των γειτονικών τετραγώνων μιας ομάδας με το πλήθος των μεταβλητών που απομακρύνονται.","points":2,"retry":true,"pairs":[{"l":"Ομάδα 2 τετραγώνων","r":"1 μεταβλητή"},{"l":"Ομάδα 4 τετραγώνων","r":"2 μεταβλητές"},{"l":"Ομάδα 8 τετραγώνων","r":"3 μεταβλητές"}],"id":"yl4mfsa7"},{"type":"fill","text":"Συμπλήρωσε τα κενά.","points":1,"retry":true,"bank":false,"extra":"","gap":"Στον χάρτη Karnaugh τριών μεταβλητών, η πρώτη γραμμή έχει με τη σειρά τους ελάχιστους όρους m0, m1, [m3|3] και [m2|2].","id":"7yd30yju"},{"type":"order","text":"Βάλε στη σωστή σειρά τα βήματα της σχεδίασης ενός συνδυαστικού κυκλώματος.","points":1,"retry":true,"items":["Κατασκευή του πίνακα αληθείας","Εύρεση των συναρτήσεων εξόδου","Απλοποίηση των συναρτήσεων εξόδου","Σχεδίαση του λογικού κυκλώματος"],"id":"emvdukx6"},{"dc":"","out":"Y","partial":50,"gates":{"not":1,"and":1,"or":1},"g3":false,"sim":true,"retry":true,"type":"comb","text":"Δίνεται η λογική συνάρτηση δύο μεταβλητών.","src":"expr","fexpr":"Y = AB' + AB","nv":2,"mint":"","show":"expr","parts":{"table":0,"kmap":1,"simp":1,"circ":0},"kfill":true,"points":4,"id":"pd1pg6ix"},{"dc":"","out":"Y","partial":50,"gates":{"not":1,"and":1,"or":1},"g3":false,"sim":true,"retry":true,"type":"comb","text":"Δίνεται η λογική συνάρτηση τριών μεταβλητών.","src":"expr","fexpr":"Y = A'BC + AC","nv":3,"mint":"","show":"expr","parts":{"table":0,"kmap":1,"simp":1,"circ":0},"kfill":true,"points":4,"id":"mq1fs7dv"},{"dc":"","out":"Y","partial":50,"gates":{"not":1,"and":1,"or":1},"g3":false,"sim":true,"retry":true,"type":"comb","text":"Ένα συνδυαστικό κύκλωμα έχει εισόδους A, B, C (αριθμός 3 bits, A το MSB) και έξοδο Y = 1 όταν ο αριθμός είναι μικρότερος από 3. Δίνεται ο πίνακας αληθείας του.","src":"mint","fexpr":"","nv":3,"mint":"0, 1, 2","show":"table","parts":{"table":0,"kmap":1,"simp":1,"circ":0},"kfill":true,"points":4,"id":"ftsr8eni"}],"kind":"quiz"}</script>
+<script type="application/json" id="exam-data">{"id":"cwm6q1s56hwwd07f","title":"Απλοποιήση με πίνακες Karnaugh","subject":"Ψηφιακά Συστήματα","grade":"ΒΗΛ","intro":"Κεφάλαιο 3: Ανάλυση και σχεδίαση συνδυαστικών κυκλωμάτων (ελάχιστοι όροι, χάρτες Karnaugh, απλοποίηση).","settings":{"penalty":50,"scale":"20","showScore":true,"duration":0,"date":"","startCode":"","sections":"ΒΗΛ1, ΒΗΛ2, ΒΗΛ3","shuffleQ":true,"shuffleOpt":true,"accent":"#2f3640","accent2":"#6b7785","pinHash":"","layout":"cards","qlayout":"cards","showSol":true,"theme":"light","themeToggle":true,"printBtn":true},"questions":[{"type":"tf","text":"Σε ένα συνδυαστικό κύκλωμα, κάθε χρονική στιγμή οι έξοδοι εξαρτώνται μόνο από τις τιμές των εισόδων την ίδια χρονική στιγμή.","points":1,"answer":true,"retry":false,"id":"0wz5fbl1"},{"type":"mc","text":"Πόσους ελάχιστους όρους έχει μια λογική συνάρτηση 4 μεταβλητών;","points":1,"retry":true,"options":[{"t":"4","c":false},{"t":"8","c":false},{"t":"16","c":true},{"t":"32","c":false}],"id":"3a2ownpy"},{"type":"tf","text":"Στον χάρτη Karnaugh, γειτονικά είναι και τα κελια που βρίσκονται σε διαγώνιες θέσεις.","points":1,"answer":false,"retry":false,"id":"sfmxo59n"},{"type":"tf","text":"Στον χάρτη Karnaugh τεσσάρων μεταβλητών, τα τετράγωνα m0 και m8 είναι γειτονικά, επειδή ο χάρτης αναδιπλώνεται.","points":1,"answer":true,"retry":false,"id":"47f2ln7i"},{"type":"match","text":"Αντιστοίχισε το πλήθος των γειτονικών τετραγώνων μιας ομάδας με το πλήθος των μεταβλητών που απομακρύνονται.","points":2,"retry":true,"pairs":[{"l":"Ομάδα 2 τετραγώνων","r":"1 μεταβλητή"},{"l":"Ομάδα 4 τετραγώνων","r":"2 μεταβλητές"},{"l":"Ομάδα 8 τετραγώνων","r":"3 μεταβλητές"}],"id":"yl4mfsa7"},{"type":"fill","text":"Συμπλήρωσε τα κενά.","points":1,"retry":true,"bank":false,"extra":"","gap":"Στον χάρτη Karnaugh τριών μεταβλητών, η πρώτη γραμμή έχει με τη σειρά τους ελάχιστους όρους m0, m1, [m3|3] και [m2|2].","id":"7yd30yju"},{"type":"order","text":"Βάλε στη σωστή σειρά τα βήματα της σχεδίασης ενός συνδυαστικού κυκλώματος.","points":1,"retry":true,"items":["Κατασκευή του πίνακα αληθείας","Εύρεση των συναρτήσεων εξόδου","Απλοποίηση των συναρτήσεων εξόδου","Σχεδίαση του λογικού κυκλώματος"],"id":"emvdukx6"},{"dc":"","out":"Y","partial":50,"gates":{"not":1,"and":1,"or":1},"g3":false,"sim":true,"retry":true,"type":"comb","text":"Δίνεται η λογική συνάρτηση δύο μεταβλητών.","src":"expr","fexpr":"Y = AB' + AB","nv":2,"mint":"","show":"expr","parts":{"table":true,"kmap":1,"simp":1,"circ":0,"canon":false},"kfill":true,"points":4,"id":"pd1pg6ix"},{"dc":"","out":"Y","partial":50,"gates":{"not":1,"and":1,"or":1},"g3":false,"sim":true,"retry":true,"type":"comb","text":"Δίνεται η λογική συνάρτηση τριών μεταβλητών.","src":"expr","fexpr":"Y = A'BC + AC","nv":3,"mint":"","show":"expr","parts":{"table":true,"kmap":1,"simp":1,"circ":0,"canon":true},"kfill":true,"points":4,"id":"mq1fs7dv"},{"dc":"","out":"Y","partial":50,"gates":{"not":1,"and":1,"or":1},"g3":false,"sim":true,"retry":true,"type":"comb","text":"Ένα συνδυαστικό κύκλωμα έχει εισόδους A, B, C (αριθμός 3 bits, A το MSB) και έξοδο Y = 1 όταν ο αριθμός είναι μικρότερος από 3. Δίνεται ο πίνακας αληθείας του.","src":"mint","fexpr":"","nv":3,"mint":"0, 1, 2","show":"table","parts":{"table":0,"kmap":1,"simp":1,"circ":0,"canon":true},"kfill":true,"points":4,"id":"ftsr8eni"}],"kind":"quiz"}</script>
 <script>
 const LIB = (function () {
   /* ---------- IPv4 ---------- */
@@ -389,7 +389,7 @@ const LIB = (function () {
     let d = null; try { d = typeof u === 'string' ? JSON.parse(u || 'null') : u; } catch (e) { }
     d = d || { c: {}, g: [] };
     const n = F.vars.length, N = 2 ** n, exp = m => F.rows[m] === 'x' ? 'X' : String(F.rows[m]);
-    let cellsOk = 0; for (let m = 0; m < N; m++) if (String((d.c || {})[m] || '') === exp(m)) cellsOk++;
+    let cellsOk = 0; for (let m = 0; m < N; m++) { const u = String((d.c || {})[m] || ''); if (u === exp(m) || (u === '' && exp(m) === '0')) cellsOk++; }
     const groups = (d.g || []).map(S => ({ S, cube: cubeOf(S, n) }));
     const bad = groups.filter(x => !x.cube || x.S.some(m => F.rows[m] === 0));
     const cov = new Set(groups.flatMap(x => x.S)), miss = F.ones.filter(m => !cov.has(m));
@@ -482,6 +482,24 @@ const LIB = (function () {
     for (let i = 0; i < m; i++) { v = q.mode === 'down' ? (v - 1 + N) % N : (v + 1) % mod; rows.push(v); }
     return { n, mod, rows, bitsOf: x => [...Array(n).keys()].map(i => (x >> (n - 1 - i)) & 1) };
   }
+
+  /* άθροισμα ελαχίστων όρων: ok 1 = κανονική μορφή και σωστή, 'eq' = σωστή όχι κανονική, 0 = λάθος */
+  function checkCanon(F, src) {
+    const c = checkExpr(F, src); if (!c.ok) return c;
+    let p; try { p = parseExpr(String(src || '').replace(/^\s*[A-Za-zΑ-Ωα-ω]\w*\s*=\s*/, '')); } catch (e) { return { ok: 0 }; }
+    const terms = [], ors = n => { if (n.t === 'or') { ors(n.a); ors(n.b); } else terms.push(n); }; ors(p.ast);
+    const seen = new Set(); let canon = true;
+    for (const t of terms) {
+      const lits = [], ands = n => { if (n.t === 'and') { ands(n.a); ands(n.b); } else lits.push(n); }; ands(t);
+      const val = {};
+      for (const l of lits) { if (l.t === 'v') { if (l.n in val) canon = false; val[l.n] = 1; } else if (l.t === 'not' && l.a.t === 'v') { if (l.a.n in val) canon = false; val[l.a.n] = 0; } else canon = false; }
+      if (!canon || F.vars.some(v => !(v in val))) { canon = false; break; }
+      const m = F.vars.reduce((a, v) => a * 2 + val[v], 0); if (seen.has(m)) { canon = false; break; } seen.add(m);
+    }
+    if (canon && F.ones.some(m => !seen.has(m))) canon = false;
+    return { ok: canon ? 1 : 'eq', html: c.html, terms: terms.length };
+  }
+  const canonHtml = F => F.ones.length ? F.ones.map(m => F.vars.map((v, i) => ((m >> (F.vars.length - 1 - i)) & 1) ? v : `<span class="ov">${v}</span>`).join('·')).join(' + ') : '0';
 
   /* ---------- κύκλωμα πυλών ---------- */
   const GATES = { not: 'NOT', and: 'AND', or: 'OR', nand: 'NAND', nor: 'NOR', xor: 'XOR', xnor: 'XNOR' };
@@ -581,7 +599,7 @@ const LIB = (function () {
 .cc-hit{fill:transparent;cursor:crosshair}.cc-g .gb,.cc-g .gl,.cc-pin,.cc-term .gl,.cc-lb{pointer-events:none}.cc-body{fill:transparent;cursor:grab}
 .cc-g.sel .cc-body{fill:rgba(11,79,138,.08);stroke:#0b4f8a;stroke-dasharray:4 3}
 .cc-del{cursor:pointer}.cc-del circle{fill:#c1121f}.cc-del text{fill:#fff;font:700 12px sans-serif;text-anchor:middle;pointer-events:none}`;
-  return { ipToInt, intToIp, maskStr, prefixFromMask, analyze, divide, SUB_A, SUB_D, SUB_C, eqField, BASES, BSUB, parseVal, fmtVal, convAns, convEq, convSrc, parseExpr, evalE, renderE, truthTable, arithAns, arithEq, arithSrc, funcOf, minSOP, cubesHtml, checkExpr, GATES, geo, evalCirc, circCheck, circTable, drawCirc, CIRC_CSS, kmLayout, cubeOf, kmCheck, WDEV, WOPS, wOpsFor, wLabel, wSigs, wv, wEdge, simWave, drawWave, WAVE_CSS, regSim, cntSim, tLab };
+  return { ipToInt, intToIp, maskStr, prefixFromMask, analyze, divide, SUB_A, SUB_D, SUB_C, eqField, BASES, BSUB, parseVal, fmtVal, convAns, convEq, convSrc, parseExpr, evalE, renderE, truthTable, arithAns, arithEq, arithSrc, funcOf, minSOP, cubesHtml, checkExpr, checkCanon, canonHtml, GATES, geo, evalCirc, circCheck, circTable, drawCirc, CIRC_CSS, kmLayout, cubeOf, kmCheck, WDEV, WOPS, wOpsFor, wLabel, wSigs, wv, wEdge, simWave, drawWave, WAVE_CSS, regSim, cntSim, tLab };
 });
 const EXAM = (function (root, E, opt) {
   opt = opt || {};
@@ -628,7 +646,7 @@ const EXAM = (function (root, E, opt) {
   const wInAt = (q, sg, k) => L.wv(q, sg, k);
   const wTL = (q, k) => (L.WDEV[q.dev] || {}).latch ? `t<sub>${k}</sub>‐t<sub>${k + 1}</sub>` : `t<sub>${k}</sub>`;
   const ord = i => i + 'ος παλμός';
-  const combParts = q => ['table', 'kmap', 'simp', 'circ'].filter(k => (q.parts || {})[k] && !(k === 'table' && q.show === 'table'));
+  const combParts = q => ['canon', 'table', 'kmap', 'simp', 'circ'].filter(k => (q.parts || {})[k] && !(k === 'table' && q.show === 'table'));
   function makePerm(q) {
     const P = {}, sh = a => S.shuffleOpt ? shuf(a) : a.slice();
     if (q.type === 'mc') P.opts = sh((q.options || []).map((o, i) => i).filter(i => filled(q.options[i].t)));
@@ -667,6 +685,7 @@ const EXAM = (function (root, E, opt) {
       case 'cnt': { const C = L.cntSim(q); if (C.err) return []; const out = []; C.rows.slice(1).forEach((v, i) => { C.bitsOf(v).forEach((b, j) => out.push({ label: `${ord(i + 1)}: Q${C.n - j}`, exp: String(b), eq: u => String(u) === String(b) })); if (q.dec) out.push({ label: `${ord(i + 1)}: δεκαδικός`, exp: String(v), eq: u => filled(u) && Number(String(u).trim()) === v }); }); return out; }
       case 'comb': {
         const F = L.funcOf(q); if (F.err) return []; const pp = combParts(q), out = [], w = 1 / (pp.length || 1);
+        if (pp.includes('canon')) out.push({ part: 'canon', w, exp: L.canonHtml(F), eq: u => { const c = L.checkCanon(F, u); return c.ok === 1 ? 1 : c.ok === 'eq' ? partOf(q) : 0; } });
         if (pp.includes('table')) { const care = F.rows.filter(x => x !== 'x').length; F.rows.forEach((x, r) => { if (x !== 'x') out.push({ part: 'table', r, w: w / care, exp: String(x), eq: u => String(u) === String(x) }); }); }
         if (pp.includes('kmap')) out.push({ part: 'kmap', w, exp: '', eq: u => { const k = L.kmCheck(F, u, q.kfill), gs = k.gScore === 1 ? 1 : k.gScore === 'part' ? partOf(q) : 0; return q.kfill ? 0.4 * k.cellsFrac + 0.6 * gs : gs; } });
         if (pp.includes('simp')) out.push({ part: 'simp', w, exp: F.minHtml, eq: u => { const c = L.checkExpr(F, u); return c.ok === 1 ? 1 : c.ok === 'eq' ? partOf(q) : 0; } });
@@ -731,18 +750,14 @@ const EXAM = (function (root, E, opt) {
       }
       case 'comb': {
         const F = L.funcOf(q); if (F.err) return '<p class="ex-hint">Μη έγκυρη συνάρτηση.</p>';
-        const pp = combParts(q), V = F.vars.join(', '), let_ = 'αβγδε'; let h = '';
+        const pp = combParts(q), V = F.vars.join(', '), let_ = 'αβγδεζ'; let h = '';
         if (q.show === 'table') h += `<p class="ex-hint">Δίνεται ο πίνακας αληθείας:</p><div class="ex-scroll"><table class="ex-tab ex-tt"><thead><tr>${F.vars.map(v => `<th>${v}</th>`).join('')}<th class="ex-oc">${esc(F.out)}</th></tr></thead><tbody>${F.rows.map((x, r) => `<tr>${F.vars.map((v, i) => `<td>${(r >> (F.vars.length - 1 - i)) & 1}</td>`).join('')}<td class="ex-oc"><b>${x === 'x' ? 'X' : x}</b></td></tr>`).join('')}</tbody></table></div>`;
         else h += `<p class="ex-given ex-fn">${q.show === 'mint' || q.src === 'mint' ? `${esc(F.out)}(${V}) = Σm(${F.ones.join(', ')})${F.dcs.length ? ` + d(${F.dcs.join(', ')})` : ''}` : `${esc(F.out)} = ${F.html}`}</p>`;
         pp.forEach((k, j) => {
-          const tag = `<h4 class="ex-part">${let_[j]}) ${{ table: 'Συμπλήρωσε τον πίνακα αληθείας', kmap: q.kfill ? 'Συμπλήρωσε τον χάρτη Karnaugh και κάνε τις ομαδοποιήσεις' : 'Κάνε τις ομαδοποιήσεις στον χάρτη Karnaugh', simp: 'Γράψε την απλοποιημένη λογική συνάρτηση', circ: 'Σχεδίασε το λογικό κύκλωμα' }[k]}</h4>`;
+          const tag = `<h4 class="ex-part">${let_[j]}) ${{ canon: 'Γράψε τη συνάρτηση ως άθροισμα ελαχίστων όρων', table: 'Συμπλήρωσε τον πίνακα αληθείας', kmap: q.kfill ? 'Συμπλήρωσε τον χάρτη Karnaugh και κάνε τις ομαδοποιήσεις' : 'Κάνε τις ομαδοποιήσεις στον χάρτη Karnaugh', simp: 'Γράψε την απλοποιημένη λογική συνάρτηση', circ: 'Σχεδίασε το λογικό κύκλωμα' }[k]}</h4>`;
           if (k === 'table') h += tag + `<div class="ex-scroll"><table class="ex-tab ex-tt"><thead><tr>${F.vars.map(v => `<th>${v}</th>`).join('')}<th class="ex-oc">${esc(F.out)}</th></tr></thead><tbody>${F.rows.map((x, r) => `<tr>${F.vars.map((v, i) => `<td>${(r >> (F.vars.length - 1 - i)) & 1}</td>`).join('')}<td class="ex-oc">${x === 'x' ? '<b>X</b>' : `<button type="button" class="ex-tg" data-g="${g++}" data-v="" aria-label="Τιμή">–</button>`}</td></tr>`).join('')}</tbody></table></div>`;
           if (k === 'kmap') h += tag + `<div class="ex-km" data-g="${g++}" data-v="" data-fill="${q.kfill ? 1 : ''}"></div>`;
-          if (k === 'simp') h += tag + `<div class="ex-row ex-exr"><b>${esc(F.out)} =</b><input type="hidden" data-g="${g++}" data-expr><div class="ex-eqd" tabindex="0" role="textbox" aria-label="Απλοποιημένη συνάρτηση"><span class="ex-eqv"></span><span class="ex-car"></span></div></div>
-            <div class="ex-kp"><div>${F.vars.map(v => `<button type="button" data-act="kp" data-ins="${v}">${v}</button><button type="button" data-act="kp" data-ins="${v}'"><span class="ov">${v}</span></button>`).join('')}</div>
-            <div><button type="button" data-act="kp" data-ins="+" title="OR">+</button><button type="button" data-act="kp" data-ins="·" title="AND">·</button><button type="button" data-act="kp" data-ins="⊕" title="XOR" class="ex-kps">⊕︎</button><button type="button" data-act="kp" data-ins="⊙" title="XNOR" class="ex-kps">⊙︎</button><button type="button" data-act="kp" data-ins="(">(</button><button type="button" data-act="kp" data-ins=")">)</button><button type="button" data-act="kp" data-ins="'" title="Άρνηση της παρένθεσης: πάτα το αμέσως μετά το «)»" class="ex-kpn"><span class="ov">(…)</span></button></div>
-            <div><button type="button" data-act="kp" data-kb="back" class="ex-kpw">⌫ Σβήσιμο</button><button type="button" data-act="kp" data-kb="clear" class="ex-kpw">Καθαρισμός</button></div></div>
-            <p class="ex-prev" aria-live="polite"></p><p class="ex-hint">Γράψε τη συνάρτηση με τα κουμπιά (ή με το πληκτρολόγιο). Για άρνηση παρένθεσης πάτα «<span class="ov">(…)</span>» αμέσως μετά το «)».</p>`;
+          if (k === 'simp' || k === 'canon') h += tag + exprUI(F, g++, k === 'canon' ? 'Άθροισμα ελαχίστων όρων' : 'Απλοποιημένη συνάρτηση');
           if (k === 'circ') { const gs = Object.keys(L.GATES).filter(t => (q.gates || {})[t]); h += tag + `<div class="ex-circ" data-g="${g++}" data-v="" data-gates="${gs.join(',')}" data-g3="${q.g3 ? 1 : ''}" data-sim="${q.sim ? 1 : ''}"></div>`; }
         });
         return h;
@@ -781,6 +796,13 @@ const EXAM = (function (root, E, opt) {
   }
 
   /* ---------- επεξεργαστής κυκλώματος ---------- */
+  function exprUI(F, gi, label) {
+    return `<div class="ex-exw"><div class="ex-row ex-exr"><b>${esc(F.out)} =</b><input type="hidden" data-g="${gi}" data-expr><div class="ex-eqd" tabindex="0" role="textbox" aria-label="${label}"><span class="ex-eqv"></span><span class="ex-car"></span></div></div>
+      <div class="ex-kp"><div>${F.vars.map(v => `<button type="button" data-act="kp" data-ins="${v}">${v}</button><button type="button" data-act="kp" data-ins="${v}'"><span class="ov">${v}</span></button>`).join('')}</div>
+      <div><button type="button" data-act="kp" data-ins="+" title="OR">+</button><button type="button" data-act="kp" data-ins="·" title="AND">·</button><button type="button" data-act="kp" data-ins="⊕" title="XOR" class="ex-kps">⊕\uFE0E</button><button type="button" data-act="kp" data-ins="⊙" title="XNOR" class="ex-kps">⊙\uFE0E</button><button type="button" data-act="kp" data-ins="(">(</button><button type="button" data-act="kp" data-ins=")">)</button><button type="button" data-act="kp" data-ins="'" title="Άρνηση της παρένθεσης: πάτα το αμέσως μετά το «)»" class="ex-kpn"><span class="ov">(…)</span></button></div>
+      <div><button type="button" data-act="kp" data-kb="back" class="ex-kpw">⌫ Σβήσιμο</button><button type="button" data-act="kp" data-kb="clear" class="ex-kpw">Καθαρισμός</button></div></div>
+      <p class="ex-prev" aria-live="polite"></p><p class="ex-hint">Γράψε με τα κουμπιά (ή με το πληκτρολόγιο). Για άρνηση παρένθεσης πάτα «<span class="ov">(…)</span>» αμέσως μετά το «)».</p></div>`;
+  }
   function rawHtml(v) {
     const st2 = [''], out = c => { st2[st2.length - 1] += c; };
     for (let i = 0; i < v.length; i++) {
@@ -796,7 +818,7 @@ const EXAM = (function (root, E, opt) {
     return st2[0];
   }
   function exprPrev(inp) {
-    const row = inp.closest('.ex-b'), pv = row && row.querySelector('.ex-prev'), dv = row && row.querySelector('.ex-eqv');
+    const row = inp.closest('.ex-exw') || inp.closest('.ex-b'), pv = row && row.querySelector('.ex-prev'), dv = row && row.querySelector('.ex-eqv');
     const v = inp.value.trim();
     if (dv) dv.innerHTML = rawHtml(v);
     if (!pv) return;
@@ -805,12 +827,12 @@ const EXAM = (function (root, E, opt) {
     catch (e) { pv.textContent = 'Η παράσταση δεν είναι ακόμη πλήρης: ' + e.message; pv.className = 'ex-prev bad'; }
   }
   function kp(b, key) {
-    const el = b.closest('.ex-q'), inp = el && el.querySelector('[data-expr]'); if (!inp || inp.disabled) return;
+    const el = b.closest('.ex-q'), wrap = b.closest('.ex-exw') || el, inp = wrap && wrap.querySelector('[data-expr]'); if (!inp || inp.disabled) return;
     let v = inp.value;
     if (key === 'back' || b && b.dataset.kb === 'back') v = /[A-Za-z]'$/.test(v) ? v.slice(0, -2) : v.slice(0, -1);
     else if (key === 'clear' || b && b.dataset.kb === 'clear') v = '';
     else { const ins = key || b.dataset.ins; if (ins === "'" && !/\)$/.test(v)) return; v += ins; }
-    inp.value = v; exprPrev(inp); el.querySelectorAll('.ex-eqd').forEach(x => x.classList.remove('ex-bad')); autosave(el);
+    inp.value = v; exprPrev(inp); wrap.querySelectorAll('.ex-eqd').forEach(x => x.classList.remove('ex-bad')); autosave(el);
   }
   function wvEditor(box, q) {
     const R = L.simWave(q);
@@ -839,7 +861,7 @@ const EXAM = (function (root, E, opt) {
         return `<td><button type="button" class="km-c${inCur ? ' cur' : ''}${fill ? '' : ' fixed'}" data-m="${m}" ${bg ? `style="background:${bg}"` : ''} ${lk ? 'disabled' : ''} aria-label="Κελί ${m}">${v === '' ? '<span class="km-e">·</span>' : v}<span class="km-m">${m}</span><span class="km-d">${gi.map(i => `<i style="background:${KMC[i % KMC.length]}"></i>`).join('')}</span></button></td>`; };
       box.innerHTML = `<div class="km-wrap"><table class="km"><tr><th class="km-corner"></th>${K.cols.map(c => `<th>${c}</th>`).join('')}</tr>${K.rows.map((r, ri) => `<tr><th>${r}</th>${K.cols.map((c, ci) => cell(K.idx(ri, ci))).join('')}</tr>`).join('')}</table>
         <div class="km-side"><div class="km-bar">${cur ? `<button type="button" class="ex-btn" data-km="done">✓ Τέλος ομάδας (${cur.length})</button><button type="button" class="ex-btn2" data-km="cancel">Άκυρο</button>` : `<button type="button" class="ex-btn2" data-km="new" ${lk ? 'disabled' : ''}>+ Νέα ομάδα</button>`}</div>
-        <p class="km-msg${msg ? ' bad' : ''}">${msg || (cur ? 'Πάτα τα κελιά της ομάδας και μετά «Τέλος ομάδας».' : fill ? 'Πάτα ένα κελί για 1 → 0 → X.' : '')}</p>
+        <p class="km-msg${msg ? ' bad' : ''}">${msg || (cur ? 'Πάτα τα κελιά της ομάδας και μετά «Τέλος ομάδας».' : fill ? `Πάτα ένα κελί για 1 → 0${F.dcs.length ? ' → X' : ''}. Τα 0 δεν χρειάζεται να τα συμπληρώσεις.` : '')}</p>
         <ul class="km-gl">${(d.g || []).map((S, i) => `<li><i style="background:${KMC[i % KMC.length]}"></i>Ομάδα ${i + 1} · ${S.length} ${S.length === 1 ? 'κελί' : 'κελιά'}${lk ? '' : ` <button type="button" class="km-x" data-kx="${i}" aria-label="Διαγραφή ομάδας ${i + 1}">✕</button>`}</li>`).join('') || '<li class="km-none">Καμία ομάδα ακόμα.</li>'}</ul></div></div>`;
     }
     box._redraw = redraw;
@@ -850,7 +872,7 @@ const EXAM = (function (root, E, opt) {
       if (c) {
         const m = +c.dataset.m;
         if (cur) { cur = cur.includes(m) ? cur.filter(z => z !== m) : cur.concat(m); }
-        else if (fill) { const v = d.c[m] || ''; d.c[m] = { '': '1', '1': '0', '0': 'X', 'X': '' }[v]; if (!d.c[m]) delete d.c[m]; put(d); }
+        else if (fill) { const v = d.c[m] || ''; d.c[m] = (F.dcs.length ? { '': '1', '1': '0', '0': 'X', 'X': '' } : { '': '1', '1': '0', '0': '', 'X': '' })[v]; if (!d.c[m]) delete d.c[m]; put(d); }
       } else if (b) {
         if (b.dataset.km === 'new') cur = [];
         else if (b.dataset.km === 'cancel') cur = null;
@@ -1214,7 +1236,7 @@ const EXAM = (function (root, E, opt) {
 .rmc{list-style:none;padding:0;margin:4px 0}.rmc li{margin:2px 0}
 .rnote{font-size:12px;color:#444;margin:4px 0 0}
 .rgr{margin-top:8px;font-weight:700}
-.ov{border-top:1.4px solid currentColor;padding-top:1px;display:inline-block;line-height:1.1}
+.ov{border-top:1.4px solid currentColor;padding-top:1px;display:inline-block;line-height:1.1}.ov+.ov{margin-left:1.5px}
 .rpart{font-weight:700;margin:8px 0 2px}.rkey{color:#1a5fb4;font-weight:700}.rbl{display:inline-block;border-bottom:1.2px solid #333;height:1.3em;vertical-align:bottom;text-align:center}.rans{margin:6px 0}.rlines div{height:30px;border-bottom:1px solid #999}.rbox{border:1.2px solid #999;border-radius:4px;margin:4px 0}.rars{display:flex;flex-wrap:wrap;gap:16px 34px;margin:6px 0}.rar{position:relative;font:600 17px/1.5 Consolas,'Courier New',monospace;letter-spacing:.1em;text-align:right;min-width:150px;padding-right:4px}.rarl{border-top:2px solid #111;min-height:1.6em}.rarb{position:absolute;right:-30px;top:0;font:12px Arial;letter-spacing:0;color:#555}
 ${L.WAVE_CSS}.rkm td{min-width:44px;text-align:center}.rkm th{background:#f4f5f7;text-align:center}.rcirc{display:block;margin:4px 0}.rcirc .cc-hit,.rcirc .cc-body{fill:none;stroke:none}
 ${L.CIRC_CSS.replace(/\.cc-svg\{[^}]*\}/, '')}
@@ -1241,15 +1263,16 @@ ${L.CIRC_CSS.replace(/\.cc-svg\{[^}]*\}/, '')}
     }
     if (q.type === 'comb') {
       const F = L.funcOf(q); if (F.err) return '';
-      const sp = spec(q, P), pp = combParts(q), lt = 'αβγδε'; let h = `<p class="rtx">Συνάρτηση: <b>${q.src === 'mint' || q.show === 'mint' ? `${esc(F.out)}(${F.vars.join(', ')}) = Σm(${F.ones.join(', ')})${F.dcs.length ? ` + d(${F.dcs.join(', ')})` : ''}` : `${esc(F.out)} = ${F.html}`}</b>${q.show === 'table' ? ' <span class="mu">(δόθηκε ως πίνακας αληθείας)</span>' : ''}</p>`;
+      const sp = spec(q, P), pp = combParts(q), lt = 'αβγδεζ'; let h = `<p class="rtx">Συνάρτηση: <b>${q.src === 'mint' || q.show === 'mint' ? `${esc(F.out)}(${F.vars.join(', ')}) = Σm(${F.ones.join(', ')})${F.dcs.length ? ` + d(${F.dcs.join(', ')})` : ''}` : `${esc(F.out)} = ${F.html}`}</b>${q.show === 'table' ? ' <span class="mu">(δόθηκε ως πίνακας αληθείας)</span>' : ''}</p>`;
       pp.forEach((k, j) => {
-        h += `<p class="rpart">${lt[j]}) ${{ table: 'Πίνακας αληθείας', kmap: 'Χάρτης Karnaugh', simp: 'Απλοποιημένη συνάρτηση', circ: 'Κύκλωμα' }[k]}</p>`;
+        h += `<p class="rpart">${lt[j]}) ${{ canon: 'Άθροισμα ελαχίστων όρων', table: 'Πίνακας αληθείας', kmap: 'Χάρτης Karnaugh', simp: 'Απλοποιημένη συνάρτηση', circ: 'Κύκλωμα' }[k]}</p>`;
         if (k === 'table') { const cells = sp.map((f, i) => ({ f, u: v[i] })).filter(x => x.f.part === 'table'); h += `<table class="rt" style="width:auto"><tr>${F.vars.map(x => `<th>${x}</th>`).join('')}<th>${esc(F.out)}</th></tr>${F.rows.map((x, r) => { const c = cells.find(z => z.f.r === r); const ok = c && String(c.u) === String(x); return `<tr>${F.vars.map((vv, i) => `<td>${(r >> (F.vars.length - 1 - i)) & 1}</td>`).join('')}<td class="${x === 'x' ? '' : ok ? 'cok' : 'cbad'}">${x === 'x' ? 'X' : (filled(c && c.u) ? c.u : '–') + (ok ? '' : ` <span class="mu">(${x})</span>`)}</td></tr>`; }).join('')}</table>`; }
         if (k === 'kmap') {
           const i = sp.findIndex(f => f.part === 'kmap'), K = L.kmLayout(F.vars), R = L.kmCheck(F, v[i], q.kfill), dd = R.d;
-          h += `<table class="rt rkm" style="width:auto"><tr><th></th>${K.cols.map(c => `<th>${c}</th>`).join('')}</tr>${K.rows.map((r, ri) => `<tr><th>${r}</th>${K.cols.map((c, ci) => { const m = K.idx(ri, ci), e = F.rows[m] === 'x' ? 'X' : String(F.rows[m]), u = String((dd.c || {})[m] || ''), ok = !q.kfill || u === e, gi = (dd.g || []).map((S, j) => S.includes(m) ? j + 1 : 0).filter(Boolean); return `<td class="${q.kfill ? (ok ? 'cok' : 'cbad') : ''}"><b>${q.kfill ? (u || '–') : e}</b>${ok ? '' : ` <span class="mu">(${e})</span>`}${gi.length ? `<br><span class="mu" style="font-size:10px">ομ. ${gi.join(',')}</span>` : ''}</td>`; }).join('')}</tr>`).join('')}</table>`;
+          h += `<table class="rt rkm" style="width:auto"><tr><th></th>${K.cols.map(c => `<th>${c}</th>`).join('')}</tr>${K.rows.map((r, ri) => `<tr><th>${r}</th>${K.cols.map((c, ci) => { const m = K.idx(ri, ci), e = F.rows[m] === 'x' ? 'X' : String(F.rows[m]), u = String((dd.c || {})[m] || ''), ok = !q.kfill || u === e || (u === '' && e === '0'), gi = (dd.g || []).map((S, j) => S.includes(m) ? j + 1 : 0).filter(Boolean); return `<td class="${q.kfill ? (ok ? 'cok' : 'cbad') : ''}"><b>${q.kfill ? (u || '–') : e}</b>${ok ? '' : ` <span class="mu">(${e})</span>`}${gi.length ? `<br><span class="mu" style="font-size:10px">ομ. ${gi.join(',')}</span>` : ''}</td>`; }).join('')}</tr>`).join('')}</table>`;
           h += `<p>${q.kfill ? `Κελιά: ${R.cellsOk}/${R.N} σωστά. ` : ''}Ομάδες: ${R.groups.length ? R.groups.map((x, j) => `${j + 1}) ${x.cube ? L.cubesHtml([x.cube], F.vars) : '—'}`).join(' · ') : '—'}<br>${!R.groups.length ? '<span class="bad">✗ Δεν έγιναν ομαδοποιήσεις.</span>' : R.bad.length ? '<span class="bad">✗ Κάποια ομάδα περιέχει 0.</span>' : R.miss.length ? `<span class="bad">✗ Δεν καλύπτονται οι ελαχιστόροι ${R.miss.join(', ')}.</span>` : R.minimal ? '<span class="ok">✓ Σωστές και ελάχιστες ομαδοποιήσεις.</span>' : `<span class="mu">Σωστή κάλυψη, αλλά όχι ελάχιστη — ${Math.round(partOf(q) * 100)}% για τις ομάδες.</span>`}</p>`;
         }
+        if (k === 'canon') { const i = sp.findIndex(f => f.part === 'canon'), u = v[i], c = L.checkCanon(F, u); h += `<p>Απάντηση: <b>${filled(u) ? (c.html ? esc(F.out) + ' = ' + c.html : esc(u)) : '—'}</b> ${!filled(u) ? '' : c.ok === 1 ? '<span class="ok">✓ σωστό άθροισμα ελαχίστων όρων</span>' : c.ok === 'eq' ? `<span class="mu">σωστή συνάρτηση, αλλά όχι σε μορφή αθροίσματος ελαχίστων όρων — ${Math.round(partOf(q) * 100)}%</span>` : `<span class="bad">✗ ${c.err ? 'δεν διαβάζεται' : 'λάθος συνάρτηση'}</span>`}<br><span class="mu">Σωστό: ${esc(F.out)} = ${L.canonHtml(F)}</span></p>`; }
         if (k === 'simp') { const i = sp.findIndex(f => f.part === 'simp'), u = v[i], c = L.checkExpr(F, u); h += `<p>Απάντηση: <b>${filled(u) ? (c.html ? esc(F.out) + ' = ' + c.html : esc(u)) : '—'}</b> ${!filled(u) ? '' : c.ok === 1 ? '<span class="ok">✓ σωστή και απλοποιημένη</span>' : c.ok === 'eq' ? `<span class="mu">σωστή αλλά όχι η απλούστερη (${c.lits} μεταβλητές έναντι ${F.minLits}) — ${Math.round(partOf(q) * 100)}%</span>` : `<span class="bad">✗ ${c.err ? 'δεν διαβάζεται' : 'λάθος συνάρτηση'}</span>`}<br><span class="mu">Ελάχιστη: ${esc(F.out)} = ${F.minHtml}</span></p>`; }
         if (k === 'circ') { const i = sp.findIndex(f => f.part === 'circ'); let d = null; try { d = JSON.parse(v[i] || 'null'); } catch (e) { } const r = L.drawCirc(d || { g: [], w: [] }, F.vars, F.out, { labels: true }), ck = L.circCheck(d, F); h += `<svg xmlns="http://www.w3.org/2000/svg" class="rcirc" viewBox="0 0 ${r.W} ${r.H}" width="${Math.round(r.W * 0.85)}" height="${Math.round(r.H * 0.85)}">${r.svg}</svg><p>${ck.ok ? '<span class="ok">✓ Το κύκλωμα υλοποιεί τη συνάρτηση.</span>' : ck.why === 'empty' ? '<span class="bad">✗ Δεν σχεδιάστηκε κύκλωμα.</span>' : ck.why === 'open' ? '<span class="bad">✗ Το κύκλωμα είναι ελλιπές (ασύνδετες είσοδοι ή έξοδος).</span>' : `<span class="bad">✗ Λάθος έξοδος στις γραμμές ${ck.bad.join(', ')} του πίνακα αληθείας.</span>`}</p>`; }
       });
@@ -1303,13 +1326,14 @@ ${L.CIRC_CSS.replace(/\.cc-svg\{[^}]*\}/, '')}
         case 'arith': h = `<div class="rars">${(q.rows || []).filter(r => L.arithAns(r) != null).map(r => `<div class="rar"><div>${esc(L.arithSrc(r.a))}</div><div>${r.op === '-' ? '−' : '+'} ${esc(L.arithSrc(r.b))}</div><div class="rarl">${key ? `<span class="rkey">${esc(L.arithAns(r))}</span>` : '&nbsp;'}</div><span class="rarb">(${L.BSUB[r.base]})</span></div>`).join('')}</div>`; break;
         case 'truth': { const T = L.truthTable(q); if (T.err) break; h = `<table class="rt" style="width:auto"><tr>${T.vars.map(x => `<th>${x}</th>`).join('')}${T.cols.map((c, ci) => `<th style="min-width:70px">${colHead(q, c, ci, T.cols.length)}</th>`).join('')}</tr>${T.rows.map(r => `<tr>${r.ins.map(x => `<td>${x}</td>`).join('')}${r.outs.map(o => box(key ? o : null)).join('')}</tr>`).join('')}</table>`; break; }
         case 'comb': {
-          const F = L.funcOf(q); if (F.err) break; const pp = combParts(q), lt = 'αβγδε';
+          const F = L.funcOf(q); if (F.err) break; const pp = combParts(q), lt = 'αβγδεζ';
           h = q.show === 'table' ? `<table class="rt" style="width:auto"><tr>${F.vars.map(v => `<th>${v}</th>`).join('')}<th>${esc(F.out)}</th></tr>${F.rows.map((x, r) => `<tr>${F.vars.map((v, k) => `<td>${(r >> (F.vars.length - 1 - k)) & 1}</td>`).join('')}<td><b>${x === 'x' ? 'X' : x}</b></td></tr>`).join('')}</table>` : `<p class="rans">${q.show === 'mint' || q.src === 'mint' ? `${esc(F.out)}(${F.vars.join(', ')}) = Σm(${F.ones.join(', ')})${F.dcs.length ? ` + d(${F.dcs.join(', ')})` : ''}` : `${esc(F.out)} = ${F.html}`}</p>`;
           pp.forEach((k, j) => {
-            h += `<p class="rpart">${lt[j]}) ${{ table: 'Να συμπληρώσετε τον πίνακα αληθείας.', kmap: 'Να συμπληρώσετε τον χάρτη Karnaugh και να κάνετε τις ομαδοποιήσεις.', simp: 'Να γράψετε την απλοποιημένη λογική συνάρτηση.', circ: 'Να σχεδιάσετε το λογικό κύκλωμα.' }[k]}</p>`;
+            h += `<p class="rpart">${lt[j]}) ${{ canon: 'Να γράψετε τη συνάρτηση ως άθροισμα ελαχίστων όρων.', table: 'Να συμπληρώσετε τον πίνακα αληθείας.', kmap: 'Να συμπληρώσετε τον χάρτη Karnaugh και να κάνετε τις ομαδοποιήσεις.', simp: 'Να γράψετε την απλοποιημένη λογική συνάρτηση.', circ: 'Να σχεδιάσετε το λογικό κύκλωμα.' }[k]}</p>`;
             if (k === 'table') h += `<table class="rt" style="width:auto"><tr>${F.vars.map(v => `<th>${v}</th>`).join('')}<th style="min-width:60px">${esc(F.out)}</th></tr>${F.rows.map((x, r) => `<tr>${F.vars.map((v, z) => `<td>${(r >> (F.vars.length - 1 - z)) & 1}</td>`).join('')}${x === 'x' ? '<td><b>X</b></td>' : box(key ? x : null)}</tr>`).join('')}</table>`;
             if (k === 'kmap') { const KL = L.kmLayout(F.vars); h += `<table class="rt rkm" style="width:auto"><tr><th></th>${KL.cols.map(c => `<th>${c}</th>`).join('')}</tr>${KL.rows.map((r, ri) => `<tr><th>${r}</th>${KL.cols.map((c, ci) => { const m = KL.idx(ri, ci); return !q.kfill || key ? `<td class="${key && q.kfill ? 'rkey' : ''}" style="height:34px"><b>${F.rows[m] === 'x' ? 'X' : F.rows[m]}</b></td>` : '<td style="height:34px"></td>'; }).join('')}</tr>`).join('')}</table>${key ? `<p class="rans"><span class="rkey">Ομάδες: ${F.min.terms.map(t => L.cubesHtml([t], F.vars)).join(' · ')}</span></p>` : ''}`; }
             if (k === 'simp') h += `<p class="rans">${esc(F.out)} = ${key ? `<span class="rkey">${F.minHtml}</span>` : blank(420)}</p>`;
+            if (k === 'canon') h += `<p class="rans">${esc(F.out)} = ${key ? `<span class="rkey">${L.canonHtml(F)}</span>` : blank(560)}</p>`;
             if (k === 'circ') h += key ? `<p class="rans"><span class="rkey">Οποιοδήποτε κύκλωμα υλοποιεί την ${esc(F.out)} = ${F.minHtml}</span></p>` : '<div class="rbox" style="height:230px"></div>';
           });
           break; }
@@ -1429,9 +1453,9 @@ ${L.CIRC_CSS.replace(/\.cc-svg\{[^}]*\}/, '')}
     if (e.key === 'Enter' && e.target.id === 'exPin') { e.preventDefault(); pin(); return; }
     if (e.key === 'Escape' && root.querySelector('.ex-modal')) { closeModal(); return; }
     const eqd = e.target.closest && e.target.closest('.ex-eqd');
-    if (eqd) { const q = qOf(eqd.closest('.ex-q')), F = q && L.funcOf(q), k = e.key; if (!F || F.err || eqd.closest('.ex-q').querySelector('[data-expr]').disabled) return;
+    if (eqd) { const q = qOf(eqd.closest('.ex-q')), F = q && L.funcOf(q), k = e.key; if (!F || F.err || eqd.closest('.ex-exw').querySelector('[data-expr]').disabled) return;
       let ins = null; if (k.length === 1 && F.vars.includes(k.toUpperCase())) ins = k.toUpperCase(); else if ("+()'".includes(k) && k.length === 1) ins = k; else if (k === '*' || k === '.') ins = '·'; else if (k === '^') ins = '⊕';
-      if (ins) { e.preventDefault(); const el = eqd.closest('.ex-q'), inp = el.querySelector('[data-expr]'); if (ins === "'") { if (/[A-D)]$/.test(inp.value)) inp.value += "'"; } else inp.value += ins; exprPrev(inp); eqd.classList.remove('ex-bad'); autosave(el); }
+      if (ins) { e.preventDefault(); const el = eqd.closest('.ex-q'), inp = eqd.closest('.ex-exw').querySelector('[data-expr]'); if (ins === "'") { if (/[A-D)]$/.test(inp.value)) inp.value += "'"; } else inp.value += ins; exprPrev(inp); eqd.classList.remove('ex-bad'); autosave(el); }
       else if (k === 'Backspace') { e.preventDefault(); kp(eqd, 'back'); } else if (k === 'Delete') { e.preventDefault(); kp(eqd, 'clear'); }
       return; }
     if (e.target.classList && e.target.classList.contains('ex-tg') && !e.target.closest('.ex-circ,.ex-km') && (e.key === '0' || e.key === '1')) { e.target.dataset.v = e.key; e.target.textContent = e.key; e.target.classList.remove('ex-bad'); autosave(e.target.closest('.ex-q')); }

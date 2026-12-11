@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="generator" content="Κατασκευαστής Τεστ & Quiz 1.11">
+<meta name="generator" content="Κατασκευαστής Τεστ & Quiz 1.12">
 <title>Απλοποιήση με πίνακες Karnaugh</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,700&family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet">
@@ -120,7 +120,7 @@
 .km-wrap{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:flex-start}
 .km{border-collapse:collapse}.km th{font-weight:700;color:var(--mute);padding:4px 8px;font-variant-numeric:tabular-nums}
 .km td{border:2px solid var(--ink);padding:0}
-.km-corner{position:relative;width:62px;height:46px;background:linear-gradient(to top right,transparent calc(50% - 1px),var(--line),transparent calc(50% + 1px))}
+.km-corner{width:62px;height:40px}.km th{font-size:18px;color:var(--ink)}.km th .ov,.rkm th .ov{margin:0 1.5px}
 .km-rv{position:absolute;left:6px;bottom:3px;color:var(--ink)}.km-cv{position:absolute;right:6px;top:3px;color:var(--ink)}
 .km-c{position:relative;width:62px;height:56px;border:0;background:var(--card);font-family:inherit;font-size:22px;font-weight:700;line-height:1;color:var(--ink);cursor:pointer;display:block}
 .km-c:hover{filter:brightness(.96)}.km-c.fixed{cursor:default}.km-c.cur{background:color-mix(in srgb,var(--qa) 18%,var(--card));outline:3px solid var(--qa);outline-offset:-3px}
@@ -155,7 +155,7 @@
 </head>
 <body>
 <main id="exam"></main>
-<script type="application/json" id="exam-data">{"id":"cwm6q1s56hwwd07f","title":"Απλοποιήση με πίνακες Karnaugh","subject":"Ψηφιακά Συστήματα","grade":"ΒΗΛ","intro":"Κεφάλαιο 3: Ανάλυση και σχεδίαση συνδυαστικών κυκλωμάτων (ελάχιστοι όροι, χάρτες Karnaugh, απλοποίηση).","settings":{"penalty":50,"scale":"20","showScore":true,"duration":0,"date":"","startCode":"","sections":"","shuffleQ":false,"shuffleOpt":true,"accent":"#2f3640","accent2":"#6b7785","pinHash":"fa2b454280e7e2780227f2c52f52e41194454ca78713a7f68c40ed302bcd0bc7","layout":"cards","qlayout":"cards","showSol":true,"theme":"light","themeToggle":true,"printBtn":true},"questions":[{"type":"tf","text":"Σε ένα συνδυαστικό κύκλωμα, κάθε χρονική στιγμή οι έξοδοι εξαρτώνται μόνο από τις τιμές των εισόδων την ίδια χρονική στιγμή.","points":1,"answer":true,"retry":false,"id":"0wz5fbl1"},{"type":"mc","text":"Πόσους ελάχιστους όρους έχει μια λογική συνάρτηση 4 μεταβλητών;","points":1,"retry":true,"options":[{"t":"4","c":false},{"t":"8","c":false},{"t":"16","c":true},{"t":"32","c":false}],"id":"3a2ownpy"},{"type":"tf","text":"Στον χάρτη Karnaugh, γειτονικά είναι και τα τετράγωνα που βρίσκονται σε διαγώνιες θέσεις.","points":1,"answer":false,"retry":false,"id":"sfmxo59n"},{"type":"tf","text":"Στον χάρτη Karnaugh τεσσάρων μεταβλητών, τα τετράγωνα m0 και m8 είναι γειτονικά, επειδή ο χάρτης αναδιπλώνεται.","points":1,"answer":true,"retry":false,"id":"47f2ln7i"},{"type":"match","text":"Αντιστοίχισε το πλήθος των γειτονικών τετραγώνων μιας ομάδας με το πλήθος των μεταβλητών που απομακρύνονται.","points":2,"retry":true,"pairs":[{"l":"Ομάδα 2 τετραγώνων","r":"1 μεταβλητή"},{"l":"Ομάδα 4 τετραγώνων","r":"2 μεταβλητές"},{"l":"Ομάδα 8 τετραγώνων","r":"3 μεταβλητές"}],"id":"yl4mfsa7"},{"type":"fill","text":"Συμπλήρωσε τα κενά.","points":1,"retry":true,"bank":false,"extra":"","gap":"Στον χάρτη Karnaugh τριών μεταβλητών, η πρώτη γραμμή έχει με τη σειρά τους ελάχιστους όρους m0, m1, [m3|3] και [m2|2].","id":"7yd30yju"},{"type":"order","text":"Βάλε στη σωστή σειρά τα βήματα της σχεδίασης ενός συνδυαστικού κυκλώματος.","points":1,"retry":true,"items":["Κατασκευή του πίνακα αληθείας","Εύρεση των συναρτήσεων εξόδου","Απλοποίηση των συναρτήσεων εξόδου","Σχεδίαση του λογικού κυκλώματος"],"id":"emvdukx6"},{"dc":"","out":"Y","partial":50,"gates":{"not":1,"and":1,"or":1},"g3":false,"sim":true,"retry":false,"type":"comb","text":"Δίνεται η λογική συνάρτηση δύο μεταβλητών.","src":"expr","fexpr":"Y = AB' + AB","nv":2,"mint":"","show":"expr","parts":{"table":0,"kmap":1,"simp":1,"circ":0},"kfill":true,"points":4,"id":"pd1pg6ix"},{"dc":"","out":"Y","partial":50,"gates":{"not":1,"and":1,"or":1},"g3":false,"sim":true,"retry":false,"type":"comb","text":"Δίνεται η λογική συνάρτηση τριών μεταβλητών.","src":"expr","fexpr":"Y = A'BC + AC","nv":3,"mint":"","show":"expr","parts":{"table":0,"kmap":1,"simp":1,"circ":0},"kfill":true,"points":4,"id":"mq1fs7dv"},{"dc":"","out":"Y","partial":50,"gates":{"not":1,"and":1,"or":1},"g3":false,"sim":true,"retry":false,"type":"comb","text":"Ένα συνδυαστικό κύκλωμα έχει εισόδους A, B, C (αριθμός 3 bits, A το MSB) και έξοδο Y = 1 όταν ο αριθμός είναι μικρότερος από 3. Δίνεται ο πίνακας αληθείας του.","src":"mint","fexpr":"","nv":3,"mint":"0, 1, 2","show":"table","parts":{"table":0,"kmap":1,"simp":1,"circ":0},"kfill":true,"points":4,"id":"ftsr8eni"}],"kind":"quiz"}</script>
+<script type="application/json" id="exam-data">{"id":"cwm6q1s56hwwd07f","title":"Απλοποιήση με πίνακες Karnaugh","subject":"Ψηφιακά Συστήματα","grade":"ΒΗΛ","intro":"Κεφάλαιο 3: Ανάλυση και σχεδίαση συνδυαστικών κυκλωμάτων (ελάχιστοι όροι, χάρτες Karnaugh, απλοποίηση).","settings":{"penalty":50,"scale":"20","showScore":true,"duration":0,"date":"","startCode":"","sections":"ΒΗΛ1, ΒΗΛ2, ΒΗΛ3","shuffleQ":true,"shuffleOpt":true,"accent":"#2f3640","accent2":"#6b7785","pinHash":"","layout":"cards","qlayout":"cards","showSol":true,"theme":"light","themeToggle":true,"printBtn":true},"questions":[{"type":"tf","text":"Σε ένα συνδυαστικό κύκλωμα, κάθε χρονική στιγμή οι έξοδοι εξαρτώνται μόνο από τις τιμές των εισόδων την ίδια χρονική στιγμή.","points":1,"answer":true,"retry":false,"id":"0wz5fbl1"},{"type":"mc","text":"Πόσους ελάχιστους όρους έχει μια λογική συνάρτηση 4 μεταβλητών;","points":1,"retry":true,"options":[{"t":"4","c":false},{"t":"8","c":false},{"t":"16","c":true},{"t":"32","c":false}],"id":"3a2ownpy"},{"type":"tf","text":"Στον χάρτη Karnaugh, γειτονικά είναι και τα τετράγωνα που βρίσκονται σε διαγώνιες θέσεις.","points":1,"answer":false,"retry":false,"id":"sfmxo59n"},{"type":"tf","text":"Στον χάρτη Karnaugh τεσσάρων μεταβλητών, τα τετράγωνα m0 και m8 είναι γειτονικά, επειδή ο χάρτης αναδιπλώνεται.","points":1,"answer":true,"retry":false,"id":"47f2ln7i"},{"type":"match","text":"Αντιστοίχισε το πλήθος των γειτονικών τετραγώνων μιας ομάδας με το πλήθος των μεταβλητών που απομακρύνονται.","points":2,"retry":true,"pairs":[{"l":"Ομάδα 2 τετραγώνων","r":"1 μεταβλητή"},{"l":"Ομάδα 4 τετραγώνων","r":"2 μεταβλητές"},{"l":"Ομάδα 8 τετραγώνων","r":"3 μεταβλητές"}],"id":"yl4mfsa7"},{"type":"fill","text":"Συμπλήρωσε τα κενά.","points":1,"retry":true,"bank":false,"extra":"","gap":"Στον χάρτη Karnaugh τριών μεταβλητών, η πρώτη γραμμή έχει με τη σειρά τους ελάχιστους όρους m0, m1, [m3|3] και [m2|2].","id":"7yd30yju"},{"type":"order","text":"Βάλε στη σωστή σειρά τα βήματα της σχεδίασης ενός συνδυαστικού κυκλώματος.","points":1,"retry":true,"items":["Κατασκευή του πίνακα αληθείας","Εύρεση των συναρτήσεων εξόδου","Απλοποίηση των συναρτήσεων εξόδου","Σχεδίαση του λογικού κυκλώματος"],"id":"emvdukx6"},{"dc":"","out":"Y","partial":50,"gates":{"not":1,"and":1,"or":1},"g3":false,"sim":true,"retry":true,"type":"comb","text":"Δίνεται η λογική συνάρτηση δύο μεταβλητών.","src":"expr","fexpr":"Y = AB' + AB","nv":2,"mint":"","show":"expr","parts":{"table":0,"kmap":1,"simp":1,"circ":0},"kfill":true,"points":4,"id":"pd1pg6ix"},{"dc":"","out":"Y","partial":50,"gates":{"not":1,"and":1,"or":1},"g3":false,"sim":true,"retry":true,"type":"comb","text":"Δίνεται η λογική συνάρτηση τριών μεταβλητών.","src":"expr","fexpr":"Y = A'BC + AC","nv":3,"mint":"","show":"expr","parts":{"table":0,"kmap":1,"simp":1,"circ":0},"kfill":true,"points":4,"id":"mq1fs7dv"},{"dc":"","out":"Y","partial":50,"gates":{"not":1,"and":1,"or":1},"g3":false,"sim":true,"retry":true,"type":"comb","text":"Ένα συνδυαστικό κύκλωμα έχει εισόδους A, B, C (αριθμός 3 bits, A το MSB) και έξοδο Y = 1 όταν ο αριθμός είναι μικρότερος από 3. Δίνεται ο πίνακας αληθείας του.","src":"mint","fexpr":"","nv":3,"mint":"0, 1, 2","show":"table","parts":{"table":0,"kmap":1,"simp":1,"circ":0},"kfill":true,"points":4,"id":"ftsr8eni"}],"kind":"quiz"}</script>
 <script>
 const LIB = (function () {
   /* ---------- IPv4 ---------- */
@@ -370,11 +370,12 @@ const LIB = (function () {
 
   /* ---------- χάρτης Karnaugh ---------- */
   const GRAY = ['00', '01', '11', '10'];
+  const litOf = (vs, bits) => vs.map((v, i) => bits[i] === '1' ? v : `<span class="ov">${v}</span>`).join('');
   function kmLayout(vars) {
     const n = vars.length;
-    if (n === 2) return { rv: vars[0], cv: vars[1], rows: ['0', '1'], cols: ['0', '1'], idx: (r, c) => r * 2 + c };
-    if (n === 3) return { rv: vars[0], cv: vars[1] + vars[2], rows: ['0', '1'], cols: GRAY, idx: (r, c) => (r << 2) | parseInt(GRAY[c], 2) };
-    return { rv: vars[0] + vars[1], cv: vars[2] + vars[3], rows: GRAY, cols: GRAY, idx: (r, c) => (parseInt(GRAY[r], 2) << 2) | parseInt(GRAY[c], 2) };
+    if (n === 2) return { rv: '', cv: '', rows: ['0', '1'].map(b => litOf([vars[0]], b)), cols: ['0', '1'].map(b => litOf([vars[1]], b)), idx: (r, c) => r * 2 + c };
+    if (n === 3) return { rv: '', cv: '', rows: ['0', '1'].map(b => litOf([vars[0]], b)), cols: GRAY.map(b => litOf([vars[1], vars[2]], b)), idx: (r, c) => (r << 2) | parseInt(GRAY[c], 2) };
+    return { rv: '', cv: '', rows: GRAY.map(b => litOf([vars[0], vars[1]], b)), cols: GRAY.map(b => litOf([vars[2], vars[3]], b)), idx: (r, c) => (parseInt(GRAY[r], 2) << 2) | parseInt(GRAY[c], 2) };
   }
   function cubeOf(S, n) {
     if (!S.length || (S.length & (S.length - 1))) return null;
@@ -501,7 +502,12 @@ const LIB = (function () {
     s += `<line class="gl" x1="${bw + (G.bub ? 8 : 0)}" y1="${h / 2}" x2="${G.ox}" y2="${h / 2}"/>`;
     return s;
   }
-  function circLayout(vars) { const n = vars.length, H = Math.max(290, n * 70 + 60), W = 760; return { W, H, inY: vars.map((v, i) => Math.round(H / (n + 1) * (i + 1))), outY: Math.round(H / 2) }; }
+  function circLayout(vars) { const n = vars.length, H = Math.max(290, n * 70 + 60), W = 760; return { W, H, inX: 84, outX: W - 112, inY: vars.map((v, i) => Math.round(H / (n + 1) * (i + 1))), outY: Math.round(H / 2) }; }
+  function orthoPath(a, b, off) {
+    if (b[0] - a[0] >= 26) { const xm = Math.max(a[0] + 10, Math.min(b[0] - 10, Math.round((a[0] + b[0]) / 2 + (off || 0)))); return { d: `M${a[0]} ${a[1]} H${xm} V${b[1]} H${b[0]}`, turn: [xm, a[1]] }; }
+    const x1 = a[0] + 14, x2 = b[0] - 14, ym = Math.max(a[1], b[1]) + 42 + (off || 0);
+    return { d: `M${a[0]} ${a[1]} H${x1} V${ym} H${x2} V${b[1]} H${b[0]}`, turn: [x1, a[1]] };
+  }
   function evalCirc(d, vars, env) {
     const memo = {}, vis = {}, gs = {}; (d.g || []).forEach(g => gs[g.id] = g);
     const src = (dst, p) => { const w = (d.w || []).find(w => w.d === dst && (w.p || 0) === p); return w ? w.s : null; };
@@ -524,13 +530,27 @@ const LIB = (function () {
     return { ok: bad.length ? 0 : 1, bad, T };
   }
   function drawCirc(d, vars, out, o) {
-    o = o || {}; const Lg = circLayout(vars), on = {}; d = d || { g: [], w: [] };
+    o = o || {}; const Lg = circLayout(vars); d = d || { g: [], w: [] };
     let ev = null; if (o.vals) ev = evalCirc(d, vars, o.vals);
-    const pos = s => { const i = vars.indexOf(s); if (i >= 0) return [56, Lg.inY[i]]; const g = (d.g || []).find(g => g.id === s); if (!g) return null; const G = geo(g.t, g.n); return [g.x + G.ox, g.y + G.h / 2]; };
-    const dpos = (dst, p) => { if (dst === 'OUT') return [Lg.W - 96, Lg.outY]; const g = (d.g || []).find(g => g.id === dst); if (!g) return null; const G = geo(g.t, g.n); return [g.x - 12, g.y + G.ins[p || 0]]; };
+    const pos = s => { const i = vars.indexOf(s); if (i >= 0) return [Lg.inX, Lg.inY[i]]; const g = (d.g || []).find(g => g.id === s); if (!g) return null; const G = geo(g.t, g.n); return [g.x + G.ox, g.y + G.h / 2]; };
+    const dpos = (dst, p) => { if (dst === 'OUT') return [Lg.outX, Lg.outY]; const g = (d.g || []).find(g => g.id === dst); if (!g) return null; const G = geo(g.t, g.n); return [g.x - 12, g.y + G.ins[p || 0]]; };
     let s = `<rect class="cc-bg" data-hit="bg" x="0" y="0" width="${Lg.W}" height="${Lg.H}"/>`;
-    (d.w || []).forEach(w => { const a = pos(w.s), b = dpos(w.d, w.p); if (!a || !b) return; const dx = Math.max(30, Math.abs(b[0] - a[0]) / 2), hi = ev && ev.val(w.s) === 1; s += `<path class="cc-w${hi ? ' on' : ''}" d="M${a[0]} ${a[1]} C${a[0] + dx} ${a[1]} ${b[0] - dx} ${b[1]} ${b[0]} ${b[1]}"/>`; });
-    vars.forEach((v, i) => { const y = Lg.inY[i], hi = o.vals && o.vals[v]; s += `<g class="cc-term${hi ? ' on' : ''}"><text x="16" y="${y + 6}" class="cc-lb">${v}</text><line class="gl" x1="34" y1="${y}" x2="56" y2="${y}"/><circle class="cc-pin src${o.pend === v ? ' pend' : ''}" cx="56" cy="${y}" r="5"/><circle class="cc-hit" data-hit="src" data-id="${v}" cx="56" cy="${y}" r="13"/></g>`; });
+    const ws = (d.w || []), fan = {}; ws.forEach(w => fan[w.s] = (fan[w.s] || 0) + 1);
+    const turns = {};
+    ws.forEach((w, wi) => {
+      const a = pos(w.s), b = dpos(w.d, w.p); if (!a || !b) return;
+      const R = orthoPath(a, b, ((wi % 5) - 2) * 5), hi = ev && ev.val(w.s) === 1;
+      s += `<path class="cc-w${hi ? ' on' : ''}" d="${R.d}"/>`;
+      if (fan[w.s] > 1) (turns[w.s] = turns[w.s] || []).push({ t: R.turn, hi });
+    });
+    Object.values(turns).forEach(list => { const mx = Math.max(...list.map(x => x.t[0])); list.forEach(x => { if (x.t[0] < mx) s += `<circle class="cc-dot${x.hi ? ' on' : ''}" cx="${x.t[0]}" cy="${x.t[1]}" r="3.6"/>`; }); });
+    if (o.tmp) s += `<path class="cc-tmp" d="${o.tmp}"/>`;
+    vars.forEach((v, i) => {
+      const y = Lg.inY[i], val = o.vals ? (o.vals[v] ? 1 : 0) : null;
+      s += `<g class="cc-term${val === 1 ? ' on' : ''}"><text x="6" y="${y + 6}" class="cc-lb">${v}</text>`
+        + `<g class="cc-sw${o.sw ? ' act' : ''}"${o.sw ? ` data-hit="sw" data-id="${v}"` : ''}><rect x="26" y="${y - 13}" width="44" height="26" rx="13" class="cc-swb${val === 1 ? ' on' : ''}"/>${val == null ? '' : `<circle cx="${val ? 57 : 39}" cy="${y}" r="9.5" class="cc-swk"/><text x="${val ? 38 : 58}" y="${y + 4.5}" class="cc-swt">${val}</text>`}</g>`
+        + `<line class="gl" x1="70" y1="${y}" x2="${Lg.inX}" y2="${y}"/><circle class="cc-pin src${o.pend === v ? ' pend' : ''}" cx="${Lg.inX}" cy="${y}" r="5"/><circle class="cc-hit" data-hit="src" data-id="${v}" cx="${Lg.inX}" cy="${y}" r="13"/></g>`;
+    });
     (d.g || []).forEach(g => {
       const G = geo(g.t, g.n), sel = o.sel === g.id;
       s += `<g class="cc-g${sel ? ' sel' : ''}" transform="translate(${g.x} ${g.y})"><rect class="cc-body" data-hit="gate" data-id="${g.id}" x="-4" y="-6" width="${G.bw + 14}" height="${G.h + 12}" rx="6"/>${gateShape(g.t, g.n)}`;
@@ -540,13 +560,21 @@ const LIB = (function () {
       if (sel && o.edit) s += `<g data-hit="del" data-id="${g.id}" class="cc-del"><circle cx="${G.bw + 14}" cy="-10" r="11"/><text x="${G.bw + 14}" y="-6">✕</text></g>`;
       s += '</g>';
     });
-    const ov = ev ? ev.out : null;
-    s += `<g class="cc-term${ov === 1 ? ' on' : ''}"><circle class="cc-pin dst" cx="${Lg.W - 96}" cy="${Lg.outY}" r="5"/><circle class="cc-hit" data-hit="dst" data-id="OUT" data-p="0" cx="${Lg.W - 96}" cy="${Lg.outY}" r="13"/><line class="gl" x1="${Lg.W - 96}" y1="${Lg.outY}" x2="${Lg.W - 76}" y2="${Lg.outY}"/><text x="${Lg.W - 70}" y="${Lg.outY + 6}" class="cc-lb">${out}${ev ? ' = ' + (ov == null ? '?' : ov) : ''}</text></g>`;
+    const ov = ev ? ev.out : null, lx = Lg.outX + 36, ly = Lg.outY;
+    s += `<g class="cc-term"><line class="gl" x1="${Lg.outX}" y1="${ly}" x2="${lx - 15}" y2="${ly}"/>`
+      + `<circle cx="${lx}" cy="${ly}" r="15" class="cc-led${ov === 1 ? ' on' : ov === 0 ? ' off' : ''}"/>${ov === 1 ? `<circle cx="${lx}" cy="${ly}" r="22" class="cc-glow"/>` : ''}<circle cx="${lx - 5}" cy="${ly - 5}" r="4" class="cc-ledh"/>`
+      + `<line class="gl" x1="${lx}" y1="${ly + 15}" x2="${lx}" y2="${ly + 30}"/><line class="gl" x1="${lx - 9}" y1="${ly + 30}" x2="${lx + 9}" y2="${ly + 30}"/><line class="gl" x1="${lx - 5}" y1="${ly + 34}" x2="${lx + 5}" y2="${ly + 34}"/>`
+      + `<text x="${lx + 22}" y="${ly + 6}" class="cc-lb">${out}</text>${ov == null && ev ? `<text x="${lx}" y="${ly + 5}" class="cc-q">?</text>` : ''}`
+      + `<circle class="cc-pin dst" cx="${Lg.outX}" cy="${ly}" r="5"/><circle class="cc-hit" data-hit="dst" data-id="OUT" data-p="0" cx="${Lg.outX}" cy="${ly}" r="13"/></g>`;
     return { svg: s, W: Lg.W, H: Lg.H };
   }
   const CIRC_CSS = `.cc-svg{width:100%;height:auto;display:block;background:#fff;border:1.5px solid #c9ced8;border-radius:10px;touch-action:none;user-select:none;-webkit-user-select:none}
 .cc-svg:focus{outline:none;border-color:#0b4f8a}.cc-svg:focus-visible{outline:3px solid #0b4f8a55}.cc-bg{fill:#fff}.gb{fill:#fff;stroke:#1d2330;stroke-width:2}.gl{fill:none;stroke:#1d2330;stroke-width:2}
-.cc-w{fill:none;stroke:#3a4252;stroke-width:2.2}.cc-w.on{stroke:#d97706;stroke-width:3}
+.cc-w{fill:none;stroke:#3a4252;stroke-width:2.2;stroke-linejoin:round}.cc-w.on{stroke:#d97706;stroke-width:3}.cc-dot{fill:#3a4252}.cc-dot.on{fill:#d97706}
+.cc-tmp{fill:none;stroke:#0b4f8a;stroke-width:2.4;stroke-dasharray:6 4;pointer-events:none}
+.cc-swb{fill:#e5e7eb;stroke:#1d2330;stroke-width:1.6}.cc-swb.on{fill:#fde68a;stroke:#b45309}.cc-swk{fill:#fff;stroke:#1d2330;stroke-width:1.4}.cc-swt{font:700 13px "Noto Sans",Arial,sans-serif;fill:#1d2330;text-anchor:middle}
+.cc-sw.act{cursor:pointer}.cc-sw.act:hover .cc-swb{stroke:#0b4f8a;stroke-width:2.2}.cc-sw *{pointer-events:none}.cc-sw.act rect{pointer-events:all}
+.cc-led{fill:#fff;stroke:#1d2330;stroke-width:2}.cc-led.off{fill:#d1d5db}.cc-led.on{fill:#ef4444;stroke:#991b1b}.cc-glow{fill:rgba(239,68,68,.22);pointer-events:none}.cc-ledh{fill:rgba(255,255,255,.65);pointer-events:none}.cc-q{font:700 14px Arial;fill:#6b7280;text-anchor:middle;pointer-events:none}
 .cc-term.on .cc-lb{fill:#d97706}.cc-lb{font:700 18px "Noto Sans","Segoe UI",Arial,sans-serif;fill:#1d2330}
 .cc-gt{font:600 9px "Noto Sans","Segoe UI",Arial,sans-serif;fill:#6b7280;text-anchor:middle;pointer-events:none}
 .cc-pin{fill:#fff;stroke:#1d2330;stroke-width:1.6}.cc-pin.src{fill:#1d2330}.cc-pin.pend{fill:#d97706;stroke:#d97706;r:7}
@@ -809,7 +837,7 @@ const EXAM = (function (root, E, opt) {
       const cell = m => { const v = (d.c || {})[m] || '', gi = (d.g || []).map((S, i) => S.includes(m) ? i : -1).filter(i => i >= 0), inCur = cur && cur.includes(m);
         const tint = i => KMC[i % KMC.length] + '40', bg = !gi.length ? '' : gi.length === 1 ? tint(gi[0]) : `linear-gradient(135deg,${gi.map((i, k) => `${tint(i)} ${Math.round(k / gi.length * 100)}% ${Math.round((k + 1) / gi.length * 100)}%`).join(',')})`;
         return `<td><button type="button" class="km-c${inCur ? ' cur' : ''}${fill ? '' : ' fixed'}" data-m="${m}" ${bg ? `style="background:${bg}"` : ''} ${lk ? 'disabled' : ''} aria-label="Κελί ${m}">${v === '' ? '<span class="km-e">·</span>' : v}<span class="km-m">${m}</span><span class="km-d">${gi.map(i => `<i style="background:${KMC[i % KMC.length]}"></i>`).join('')}</span></button></td>`; };
-      box.innerHTML = `<div class="km-wrap"><table class="km"><tr><th class="km-corner"><span class="km-rv">${K.rv}</span><span class="km-cv">${K.cv}</span></th>${K.cols.map(c => `<th>${c}</th>`).join('')}</tr>${K.rows.map((r, ri) => `<tr><th>${r}</th>${K.cols.map((c, ci) => cell(K.idx(ri, ci))).join('')}</tr>`).join('')}</table>
+      box.innerHTML = `<div class="km-wrap"><table class="km"><tr><th class="km-corner"></th>${K.cols.map(c => `<th>${c}</th>`).join('')}</tr>${K.rows.map((r, ri) => `<tr><th>${r}</th>${K.cols.map((c, ci) => cell(K.idx(ri, ci))).join('')}</tr>`).join('')}</table>
         <div class="km-side"><div class="km-bar">${cur ? `<button type="button" class="ex-btn" data-km="done">✓ Τέλος ομάδας (${cur.length})</button><button type="button" class="ex-btn2" data-km="cancel">Άκυρο</button>` : `<button type="button" class="ex-btn2" data-km="new" ${lk ? 'disabled' : ''}>+ Νέα ομάδα</button>`}</div>
         <p class="km-msg${msg ? ' bad' : ''}">${msg || (cur ? 'Πάτα τα κελιά της ομάδας και μετά «Τέλος ομάδας».' : fill ? 'Πάτα ένα κελί για 1 → 0 → X.' : '')}</p>
         <ul class="km-gl">${(d.g || []).map((S, i) => `<li><i style="background:${KMC[i % KMC.length]}"></i>Ομάδα ${i + 1} · ${S.length} ${S.length === 1 ? 'κελί' : 'κελιά'}${lk ? '' : ` <button type="button" class="km-x" data-kx="${i}" aria-label="Διαγραφή ομάδας ${i + 1}">✕</button>`}</li>`).join('') || '<li class="km-none">Καμία ομάδα ακόμα.</li>'}</ul></div></div>`;
@@ -841,39 +869,46 @@ const EXAM = (function (root, E, opt) {
   function circEditor(box, q) {
     const F = L.funcOf(q); if (F.err) return;
     const gates = (box.dataset.gates || 'and,or,not').split(',').filter(Boolean), g3 = !!box.dataset.g3, sim = !!box.dataset.sim;
-    let sel = null, pend = null, drag = null, vals = {}; F.vars.forEach(v => vals[v] = 0);
+    let sel = null, pend = null, drag = null, wd = null, tmp = null, vals = {}; F.vars.forEach(v => vals[v] = 0);
     const data = () => { try { const d = JSON.parse(box.dataset.v || 'null'); if (d && d.g) return d; } catch (e) { } return { g: [], w: [] }; };
     const put = d => { box.dataset.v = JSON.stringify(d); box.dispatchEvent(new Event('input', { bubbles: true })); };
     const locked = () => box.dataset.lock === '1';
     const pal = gates.map(t => `<button type="button" class="ex-btn2 cc-add" data-add="${t}">+ ${L.GATES[t]}</button>` + (g3 && t !== 'not' ? `<button type="button" class="ex-btn2 cc-add" data-add="${t}" data-n="3">+ ${L.GATES[t]}<sub>3</sub></button>` : '')).join('');
-    box.innerHTML = `<div class="cc-bar">${pal}<button type="button" class="ex-btn2 cc-clr" data-clr>Καθαρισμός</button></div><svg class="cc-svg" tabindex="0" role="application" aria-label="Σχεδίαση κυκλώματος"></svg>${sim ? '<div class="cc-sim"></div>' : ''}<p class="ex-hint">Πρόσθεσε πύλες και σύρε τες. Για καλώδιο: πάτα μια έξοδο (● δεξιά της πύλης ή είσοδο ${F.vars.join(', ')}) και μετά μια είσοδο πύλης ή την έξοδο ${esc(F.out)}. Πάτα μια συνδεδεμένη είσοδο για να σβήσεις το καλώδιο της· πάτα μια πύλη και ✕ για να τη διαγράψεις.</p>`;
+    box.innerHTML = `<div class="cc-bar">${pal}<button type="button" class="ex-btn2 cc-clr" data-clr>Καθαρισμός</button></div><svg class="cc-svg" tabindex="0" role="application" aria-label="Σχεδίαση κυκλώματος"></svg><p class="ex-hint">Πρόσθεσε πύλες και σύρε τες στη θέση τους. Για καλώδιο: <b>σύρε με το ποντίκι</b> από έναν ακροδέκτη σε άλλον (από ● έξοδο σε ○ είσοδο). Πάτα μια συνδεδεμένη είσοδο για να σβήσεις το καλώδιό της· πάτα μια πύλη και ✕ για να τη διαγράψεις.${sim ? ` Πάτα τους διακόπτες ${F.vars.join(', ')} για να αλλάξεις τις εισόδους και δες το LED.` : ''}</p>`;
     const svg = box.querySelector('svg');
     function redraw() {
-      const d = data(), r = L.drawCirc(d, F.vars, F.out, { sel: locked() ? null : sel, pend, edit: !locked(), vals: sim ? vals : null });
+      const d = data(), r = L.drawCirc(d, F.vars, F.out, { sel: locked() ? null : sel, pend, edit: !locked(), vals: sim ? vals : null, sw: sim, tmp });
       svg.setAttribute('viewBox', `0 0 ${r.W} ${r.H}`); svg.innerHTML = r.svg;
       box.querySelectorAll('.cc-bar button').forEach(b => b.disabled = locked());
-      const sm = box.querySelector('.cc-sim');
-      if (sm) { const o = L.evalCirc(d, F.vars, vals).out; sm.innerHTML = 'Δοκιμή: ' + F.vars.map(v => `<button type="button" class="ex-tg cc-sv" data-sv="${v}">${v} = ${vals[v]}</button>`).join(' ') + ` → <b>${esc(F.out)} = ${o == null ? '?' : o}</b>`; }
     }
     box._redraw = redraw;
     const pt = e => { const m = svg.getScreenCTM(); const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; return m ? p.matrixTransform(m.inverse()) : { x: 0, y: 0 }; };
     let down = null;
+    const pinXY = h => { const c = h.getAttribute('cx'), y = h.getAttribute('cy'), g = h.closest('.cc-g'); let x = +c, yy = +y; if (g) { const m = (g.getAttribute('transform') || '').match(/translate\(([-\d.]+)[ ,]+([-\d.]+)\)/); if (m) { x += +m[1]; yy += +m[2]; } } return [x, yy]; };
+    const pinAt = e => { const el = document.elementFromPoint(e.clientX, e.clientY); return el && el.closest ? el.closest('[data-hit="src"],[data-hit="dst"]') : null; };
     svg.addEventListener('pointerdown', e => {
-      if (locked()) return; const h = e.target.closest('[data-hit]'); const P = pt(e);
+      const h = e.target.closest('[data-hit]'); if (locked() && !(h && h.dataset.hit === 'sw')) return; const P = pt(e);
       down = { h, x: P.x, y: P.y, moved: false };
       if (h && h.dataset.hit === 'gate') { const d = data(), g = d.g.find(g => g.id === h.dataset.id); if (g) { drag = { d, g, dx: P.x - g.x, dy: P.y - g.y }; svg.setPointerCapture(e.pointerId); } }
+      else if (h && (h.dataset.hit === 'src' || h.dataset.hit === 'dst')) { wd = { kind: h.dataset.hit, id: h.dataset.id, p: +h.dataset.p || 0, xy: pinXY(h) }; svg.setPointerCapture(e.pointerId); e.preventDefault(); }
     });
     svg.addEventListener('pointermove', e => {
       if (!down) return; const P = pt(e);
       if (Math.hypot(P.x - down.x, P.y - down.y) > 4) down.moved = true;
+      if (wd && down.moved) { const a = wd.kind === 'src' ? wd.xy : [P.x, P.y], b = wd.kind === 'src' ? [P.x, P.y] : wd.xy; tmp = b[0] - a[0] >= 26 ? `M${a[0]} ${a[1]} H${Math.round((a[0] + b[0]) / 2)} V${b[1]} H${b[0]}` : `M${a[0]} ${a[1]} H${a[0] + 14} V${b[1]} H${b[0]}`; pend = null; redraw(); return; }
       if (drag && down.moved) { const Lg = { W: 760, H: svg.viewBox.baseVal.height }; drag.g.x = Math.round(Math.min(Lg.W - 170, Math.max(80, P.x - drag.dx)) / 5) * 5; drag.g.y = Math.round(Math.min(Lg.H - 60, Math.max(14, P.y - drag.dy)) / 5) * 5; box.dataset.v = JSON.stringify(drag.d); sel = drag.g.id; redraw(); }
     });
     svg.addEventListener('pointerup', e => {
       if (!down) return; const dn = down; down = null;
       if (drag) { const dd = drag; drag = null; if (dn.moved) { put(dd.d); return; } }
+      if (wd) { const w0 = wd; wd = null; if (dn.moved) { tmp = null; const t = pinAt(e), d = data();
+          if (t && t.dataset.hit !== w0.kind) { const S = w0.kind === 'src' ? w0 : { id: t.dataset.id }, D = w0.kind === 'dst' ? w0 : { id: t.dataset.id, p: +t.dataset.p || 0 };
+            if (S.id !== D.id) { const has = d.w.findIndex(w => w.d === D.id && (w.p || 0) === (D.p || 0)); if (has >= 0) d.w.splice(has, 1); d.w.push({ s: S.id, d: D.id, p: D.p || 0 }); put(d); } }
+          redraw(); return; } }
       if (dn.moved) return;
       const h = dn.h, d = data(), kind = h ? h.dataset.hit : 'bg', id = h && h.dataset.id;
-      if (kind === 'gate') { sel = sel === id ? null : id; pend = null; }
+      if (kind === 'sw') { vals[id] = vals[id] ? 0 : 1; }
+      else if (kind === 'gate') { sel = sel === id ? null : id; pend = null; }
       else if (kind === 'del') { d.g = d.g.filter(g => g.id !== id); d.w = d.w.filter(w => w.s !== id && w.d !== id); sel = null; put(d); }
       else if (kind === 'src') { pend = pend === id ? null : id; sel = null; }
       else if (kind === 'dst') {
@@ -1212,7 +1247,7 @@ ${L.CIRC_CSS.replace(/\.cc-svg\{[^}]*\}/, '')}
         if (k === 'table') { const cells = sp.map((f, i) => ({ f, u: v[i] })).filter(x => x.f.part === 'table'); h += `<table class="rt" style="width:auto"><tr>${F.vars.map(x => `<th>${x}</th>`).join('')}<th>${esc(F.out)}</th></tr>${F.rows.map((x, r) => { const c = cells.find(z => z.f.r === r); const ok = c && String(c.u) === String(x); return `<tr>${F.vars.map((vv, i) => `<td>${(r >> (F.vars.length - 1 - i)) & 1}</td>`).join('')}<td class="${x === 'x' ? '' : ok ? 'cok' : 'cbad'}">${x === 'x' ? 'X' : (filled(c && c.u) ? c.u : '–') + (ok ? '' : ` <span class="mu">(${x})</span>`)}</td></tr>`; }).join('')}</table>`; }
         if (k === 'kmap') {
           const i = sp.findIndex(f => f.part === 'kmap'), K = L.kmLayout(F.vars), R = L.kmCheck(F, v[i], q.kfill), dd = R.d;
-          h += `<table class="rt rkm" style="width:auto"><tr><th>${K.rv}\\${K.cv}</th>${K.cols.map(c => `<th>${c}</th>`).join('')}</tr>${K.rows.map((r, ri) => `<tr><th>${r}</th>${K.cols.map((c, ci) => { const m = K.idx(ri, ci), e = F.rows[m] === 'x' ? 'X' : String(F.rows[m]), u = String((dd.c || {})[m] || ''), ok = !q.kfill || u === e, gi = (dd.g || []).map((S, j) => S.includes(m) ? j + 1 : 0).filter(Boolean); return `<td class="${q.kfill ? (ok ? 'cok' : 'cbad') : ''}"><b>${q.kfill ? (u || '–') : e}</b>${ok ? '' : ` <span class="mu">(${e})</span>`}${gi.length ? `<br><span class="mu" style="font-size:10px">ομ. ${gi.join(',')}</span>` : ''}</td>`; }).join('')}</tr>`).join('')}</table>`;
+          h += `<table class="rt rkm" style="width:auto"><tr><th></th>${K.cols.map(c => `<th>${c}</th>`).join('')}</tr>${K.rows.map((r, ri) => `<tr><th>${r}</th>${K.cols.map((c, ci) => { const m = K.idx(ri, ci), e = F.rows[m] === 'x' ? 'X' : String(F.rows[m]), u = String((dd.c || {})[m] || ''), ok = !q.kfill || u === e, gi = (dd.g || []).map((S, j) => S.includes(m) ? j + 1 : 0).filter(Boolean); return `<td class="${q.kfill ? (ok ? 'cok' : 'cbad') : ''}"><b>${q.kfill ? (u || '–') : e}</b>${ok ? '' : ` <span class="mu">(${e})</span>`}${gi.length ? `<br><span class="mu" style="font-size:10px">ομ. ${gi.join(',')}</span>` : ''}</td>`; }).join('')}</tr>`).join('')}</table>`;
           h += `<p>${q.kfill ? `Κελιά: ${R.cellsOk}/${R.N} σωστά. ` : ''}Ομάδες: ${R.groups.length ? R.groups.map((x, j) => `${j + 1}) ${x.cube ? L.cubesHtml([x.cube], F.vars) : '—'}`).join(' · ') : '—'}<br>${!R.groups.length ? '<span class="bad">✗ Δεν έγιναν ομαδοποιήσεις.</span>' : R.bad.length ? '<span class="bad">✗ Κάποια ομάδα περιέχει 0.</span>' : R.miss.length ? `<span class="bad">✗ Δεν καλύπτονται οι ελαχιστόροι ${R.miss.join(', ')}.</span>` : R.minimal ? '<span class="ok">✓ Σωστές και ελάχιστες ομαδοποιήσεις.</span>' : `<span class="mu">Σωστή κάλυψη, αλλά όχι ελάχιστη — ${Math.round(partOf(q) * 100)}% για τις ομάδες.</span>`}</p>`;
         }
         if (k === 'simp') { const i = sp.findIndex(f => f.part === 'simp'), u = v[i], c = L.checkExpr(F, u); h += `<p>Απάντηση: <b>${filled(u) ? (c.html ? esc(F.out) + ' = ' + c.html : esc(u)) : '—'}</b> ${!filled(u) ? '' : c.ok === 1 ? '<span class="ok">✓ σωστή και απλοποιημένη</span>' : c.ok === 'eq' ? `<span class="mu">σωστή αλλά όχι η απλούστερη (${c.lits} μεταβλητές έναντι ${F.minLits}) — ${Math.round(partOf(q) * 100)}%</span>` : `<span class="bad">✗ ${c.err ? 'δεν διαβάζεται' : 'λάθος συνάρτηση'}</span>`}<br><span class="mu">Ελάχιστη: ${esc(F.out)} = ${F.minHtml}</span></p>`; }
@@ -1273,7 +1308,7 @@ ${L.CIRC_CSS.replace(/\.cc-svg\{[^}]*\}/, '')}
           pp.forEach((k, j) => {
             h += `<p class="rpart">${lt[j]}) ${{ table: 'Να συμπληρώσετε τον πίνακα αληθείας.', kmap: 'Να συμπληρώσετε τον χάρτη Karnaugh και να κάνετε τις ομαδοποιήσεις.', simp: 'Να γράψετε την απλοποιημένη λογική συνάρτηση.', circ: 'Να σχεδιάσετε το λογικό κύκλωμα.' }[k]}</p>`;
             if (k === 'table') h += `<table class="rt" style="width:auto"><tr>${F.vars.map(v => `<th>${v}</th>`).join('')}<th style="min-width:60px">${esc(F.out)}</th></tr>${F.rows.map((x, r) => `<tr>${F.vars.map((v, z) => `<td>${(r >> (F.vars.length - 1 - z)) & 1}</td>`).join('')}${x === 'x' ? '<td><b>X</b></td>' : box(key ? x : null)}</tr>`).join('')}</table>`;
-            if (k === 'kmap') { const KL = L.kmLayout(F.vars); h += `<table class="rt rkm" style="width:auto"><tr><th>${KL.rv}\\${KL.cv}</th>${KL.cols.map(c => `<th>${c}</th>`).join('')}</tr>${KL.rows.map((r, ri) => `<tr><th>${r}</th>${KL.cols.map((c, ci) => { const m = KL.idx(ri, ci); return !q.kfill || key ? `<td class="${key && q.kfill ? 'rkey' : ''}" style="height:34px"><b>${F.rows[m] === 'x' ? 'X' : F.rows[m]}</b></td>` : '<td style="height:34px"></td>'; }).join('')}</tr>`).join('')}</table>${key ? `<p class="rans"><span class="rkey">Ομάδες: ${F.min.terms.map(t => L.cubesHtml([t], F.vars)).join(' · ')}</span></p>` : ''}`; }
+            if (k === 'kmap') { const KL = L.kmLayout(F.vars); h += `<table class="rt rkm" style="width:auto"><tr><th></th>${KL.cols.map(c => `<th>${c}</th>`).join('')}</tr>${KL.rows.map((r, ri) => `<tr><th>${r}</th>${KL.cols.map((c, ci) => { const m = KL.idx(ri, ci); return !q.kfill || key ? `<td class="${key && q.kfill ? 'rkey' : ''}" style="height:34px"><b>${F.rows[m] === 'x' ? 'X' : F.rows[m]}</b></td>` : '<td style="height:34px"></td>'; }).join('')}</tr>`).join('')}</table>${key ? `<p class="rans"><span class="rkey">Ομάδες: ${F.min.terms.map(t => L.cubesHtml([t], F.vars)).join(' · ')}</span></p>` : ''}`; }
             if (k === 'simp') h += `<p class="rans">${esc(F.out)} = ${key ? `<span class="rkey">${F.minHtml}</span>` : blank(420)}</p>`;
             if (k === 'circ') h += key ? `<p class="rans"><span class="rkey">Οποιοδήποτε κύκλωμα υλοποιεί την ${esc(F.out)} = ${F.minHtml}</span></p>` : '<div class="rbox" style="height:230px"></div>';
           });

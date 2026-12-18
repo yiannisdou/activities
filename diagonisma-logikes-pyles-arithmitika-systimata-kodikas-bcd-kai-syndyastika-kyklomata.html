@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="generator" content="Κατασκευαστής Τεστ & Quiz 1.19">
+<meta name="generator" content="Κατασκευαστής Τεστ & Quiz 1.20">
 <title>Διαγώνισμα: Λογικές πύλες, Αριθμητικά συστήματα, Κώδικας BCD και Συνδυαστικά κυκλώματα</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,700&family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet">
@@ -406,14 +406,15 @@ const LIB = (function () {
     let d = null; try { d = typeof u === 'string' ? JSON.parse(u || 'null') : u; } catch (e) { }
     d = d || { c: {}, g: [] };
     const n = F.vars.length, N = 2 ** n, exp = m => F.rows[m] === 'x' ? 'X' : String(F.rows[m]);
-    let cellsOk = 0; for (let m = 0; m < N; m++) { const u = String((d.c || {})[m] || ''); if (u === exp(m) || (u === '' && exp(m) === '0')) cellsOk++; }
+    let cellsOk = 0, hits = 0, K = 0, wrong = 0; for (let m = 0; m < N; m++) { const u = String((d.c || {})[m] || ''), e = exp(m); if (u === e || (u === '' && e === '0')) cellsOk++; if (e !== '0') { K++; if (u === e) hits++; } else if (u !== '' && u !== '0') wrong++; }
+    const cellsFrac = K ? Math.max(0, (hits - wrong) / K) : (wrong ? 0 : 1);
     const groups = (d.g || []).map(S => ({ S, cube: cubeOf(S, n) }));
     const bad = groups.filter(x => !x.cube || x.S.some(m => F.rows[m] === 0));
     const cov = new Set(groups.flatMap(x => x.S)), miss = F.ones.filter(m => !cov.has(m));
     const lits = groups.reduce((a, x) => a + (x.cube ? [...x.cube].filter(ch => ch !== '-').length : 0), 0);
     const minimal = !bad.length && !miss.length && groups.length === F.min.terms.length && lits === F.minLits;
     const gScore = !groups.length || bad.length || miss.length ? 0 : minimal ? 1 : 'part';
-    return { d, cellsFrac: cellsOk / N, cellsOk, N, groups, bad, miss, lits, minimal, gScore, html: cubesHtml(groups.filter(x => x.cube).map(x => x.cube), F.vars) };
+    return { d, cellsFrac, cellsOk, N, hits, K, wrong, groups, bad, miss, lits, minimal, gScore, html: cubesHtml(groups.filter(x => x.cube).map(x => x.cube), F.vars) };
   }
 
   /* ---------- ακολουθιακά: μανταλωτές / flip-flop ---------- */
@@ -1351,7 +1352,7 @@ ${L.CIRC_CSS.replace(/\.cc-svg\{[^}]*\}/, '')}
         if (k === 'kmap') {
           const i = sp.findIndex(f => f.part === 'kmap'), K = L.kmLayout(F.vars), R = L.kmCheck(F, v[i], q.kfill), dd = R.d;
           h += `<table class="rt rkm" style="width:auto"><tr><th></th>${K.cols.map(c => `<th>${c}</th>`).join('')}</tr>${K.rows.map((r, ri) => `<tr><th>${r}</th>${K.cols.map((c, ci) => { const m = K.idx(ri, ci), e = F.rows[m] === 'x' ? 'X' : String(F.rows[m]), u = String((dd.c || {})[m] || ''), ok = !q.kfill || u === e || (u === '' && e === '0'), gi = (dd.g || []).map((S, j) => S.includes(m) ? j + 1 : 0).filter(Boolean); return `<td class="${q.kfill ? (ok ? 'cok' : 'cbad') : ''}"><b>${q.kfill ? (u || '–') : e}</b>${ok ? '' : ` <span class="mu">(${e})</span>`}${gi.length ? `<br><span class="mu" style="font-size:10px">ομ. ${gi.join(',')}</span>` : ''}</td>`; }).join('')}</tr>`).join('')}</table>`;
-          h += `<p>${q.kfill ? `Κελιά: ${R.cellsOk}/${R.N} σωστά. ` : ''}Ομάδες: ${R.groups.length ? R.groups.map((x, j) => `${j + 1}) ${x.cube ? L.cubesHtml([x.cube], F.vars) : '—'}`).join(' · ') : '—'}<br>${!R.groups.length ? '<span class="bad">✗ Δεν έγιναν ομαδοποιήσεις.</span>' : R.bad.length ? '<span class="bad">✗ Κάποια ομάδα περιέχει 0.</span>' : R.miss.length ? `<span class="bad">✗ Δεν καλύπτονται οι ελαχιστόροι ${R.miss.join(', ')}.</span>` : R.minimal ? '<span class="ok">✓ Σωστές και ελάχιστες ομαδοποιήσεις.</span>' : `<span class="mu">Σωστή κάλυψη, αλλά όχι ελάχιστη — ${Math.round(partOf(q) * 100)}% για τις ομάδες.</span>`}</p>`;
+          h += `<p>${q.kfill ? `Κελιά: ${R.hits}/${R.K} ${F.dcs.length ? 'άσσοι/X' : 'άσσοι'} σωστά${R.wrong ? `, ${R.wrong} σε θέση μηδενικού (αφαιρούνται)` : ''}. ` : ''}Ομάδες: ${R.groups.length ? R.groups.map((x, j) => `${j + 1}) ${x.cube ? L.cubesHtml([x.cube], F.vars) : '—'}`).join(' · ') : '—'}<br>${!R.groups.length ? '<span class="bad">✗ Δεν έγιναν ομαδοποιήσεις.</span>' : R.bad.length ? '<span class="bad">✗ Κάποια ομάδα περιέχει 0.</span>' : R.miss.length ? `<span class="bad">✗ Δεν καλύπτονται οι ελαχιστόροι ${R.miss.join(', ')}.</span>` : R.minimal ? '<span class="ok">✓ Σωστές και ελάχιστες ομαδοποιήσεις.</span>' : `<span class="mu">Σωστή κάλυψη, αλλά όχι ελάχιστη — ${Math.round(partOf(q) * 100)}% για τις ομάδες.</span>`}</p>`;
         }
         if (k === 'canon') { const i = sp.findIndex(f => f.part === 'canon'), u = v[i], c = L.checkCanon(F, u); h += `<p>Απάντηση: <b>${filled(u) ? (c.html ? esc(F.out) + ' = ' + c.html : esc(u)) : '—'}</b> ${!filled(u) ? '' : c.ok === 1 ? '<span class="ok">✓ σωστό άθροισμα ελαχίστων όρων</span>' : c.ok === 'eq' ? `<span class="mu">σωστή συνάρτηση, αλλά όχι σε μορφή αθροίσματος ελαχίστων όρων — ${Math.round(partOf(q) * 100)}%</span>` : `<span class="bad">✗ ${c.err ? 'δεν διαβάζεται' : 'λάθος συνάρτηση'}</span>`}<br><span class="mu">Σωστό: ${esc(F.out)} = ${L.canonHtml(F)}</span></p>`; }
         if (k === 'simp') { const i = sp.findIndex(f => f.part === 'simp'), u = v[i], c = L.checkExpr(F, u); h += `<p>Απάντηση: <b>${filled(u) ? (c.html ? esc(F.out) + ' = ' + c.html : esc(u)) : '—'}</b> ${!filled(u) ? '' : c.ok === 1 ? '<span class="ok">✓ σωστή και απλοποιημένη</span>' : c.ok === 'eq' ? `<span class="mu">σωστή αλλά όχι η απλούστερη (${c.lits} μεταβλητές έναντι ${F.minLits}) — ${Math.round(partOf(q) * 100)}%</span>` : `<span class="bad">✗ ${c.err ? 'δεν διαβάζεται' : 'λάθος συνάρτηση'}</span>`}<br><span class="mu">Ελάχιστη: ${esc(F.out)} = ${F.minHtml}</span></p>`; }

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="generator" content="Κατασκευαστής Τεστ & Quiz 1.34">
+<meta name="generator" content="Κατασκευαστής Τεστ & Quiz 1.36">
 <title>Ασκήσεις Επανάληψης - Τοπικά Δίκτυα - Επίπεδο Πρόσβασης Δικτύου (TCP/IP)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,700&family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet">
@@ -28,19 +28,19 @@
 .ex-h{background:linear-gradient(120deg,var(--qa),var(--qb));color:#fff;border-radius:14px;padding:16px 20px 14px;margin-bottom:14px}
 .ex-h h1{font:700 clamp(21px,3.3vw,30px)/1.15 Literata,Georgia,serif;margin:0;color:#fff;text-wrap:balance}
 .ex-sub{font-size:15px;font-weight:600;opacity:.92;margin:0 0 6px;line-height:1.35}
-.ex-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin:14px 0;box-shadow:0 1px 2px rgba(0,0,0,.04),0 6px 18px rgba(0,0,0,.05)}
+.ex-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:12px 0;box-shadow:0 1px 2px rgba(0,0,0,.04),0 6px 18px rgba(0,0,0,.05)}
 .ex-center{text-align:center}
 .ex-card h2{font:700 22px/1.25 Literata,Georgia,serif;margin:0 0 8px}
 .ex-intro{margin:0 0 10px}
 .ex-facts{margin:0 0 16px;padding-left:1.2em;color:var(--mute)}.ex-facts li{margin:3px 0}.ex-facts b{color:var(--ink)}
 .ex-form{display:grid;gap:12px;margin:0 0 8px}
 .ex-form label{display:grid;gap:4px;font-weight:600;font-size:15px}
-.ex input[type=text],.ex input[type=password],.ex select,.ex textarea{font:inherit;font-size:16px;color:var(--ink);padding:9px 11px;border:1.5px solid var(--inb);border-radius:10px;min-height:44px;background:var(--card);max-width:100%;width:100%}
+.ex input[type=text],.ex input[type=password],.ex select,.ex textarea{font:inherit;font-size:16px;color:var(--ink);padding:6px 10px;border:1.5px solid var(--inb);border-radius:9px;min-height:38px;background:var(--card);max-width:100%;width:100%}
 .ex input:focus,.ex select:focus,.ex textarea:focus{outline:3px solid color-mix(in srgb,var(--qa) 30%,transparent);border-color:var(--qa)}
 .ex-err{color:var(--bdc);font-weight:600;min-height:1.4em;margin:6px 0}
 .ex-fold{font-size:13px;color:var(--mute);margin:14px 0 0}.ex-fold.ok{color:var(--okc)}
 .ex-btn{font:inherit;font-weight:700;font-size:16px;background:linear-gradient(120deg,var(--qa),var(--qb));color:#fff;border:0;border-radius:12px;padding:12px 26px;cursor:pointer;min-height:48px}
-.ex-btn2{font:inherit;font-weight:600;font-size:15px;background:var(--card);color:var(--qa);border:1.5px solid var(--line);border-radius:10px;padding:9px 16px;cursor:pointer;min-height:44px}
+.ex-btn2{font:inherit;font-weight:600;font-size:15px;background:var(--card);color:var(--qa);border:1.5px solid var(--line);border-radius:10px;padding:6px 14px;cursor:pointer;min-height:38px}
 .ex-btn2:hover{border-color:var(--qa)}
 .ex-btn:focus-visible,.ex-btn2:focus-visible,.ex-tg:focus-visible,.ex-ob button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 .ex-bar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:space-between;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 14px;margin-bottom:12px;box-shadow:0 4px 14px rgba(0,0,0,.06);font-size:15px}
@@ -49,22 +49,22 @@
 .ex-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
 .ex-n{display:inline-flex;align-items:center;justify-content:center;min-width:36px;height:36px;padding:0 8px;border-radius:18px;background:linear-gradient(120deg,var(--qa),var(--qb));color:#fff;font-weight:700}
 .ex-p{color:var(--mute);font-size:14px;text-align:right}.ex-r{color:var(--qa);font-weight:600}
-.ex-t{font-weight:600;font-size:18px;margin-bottom:12px}
+.ex-t{font-weight:600;font-size:18px;margin-bottom:10px;line-height:1.45}
 .ex img{display:block;max-width:100%;height:auto;border-radius:10px;margin:8px 0 14px}
 .ex-hint{color:var(--mute);font-size:15px;margin:4px 0 8px}
-.ex-opt{display:flex;gap:12px;align-items:center;padding:11px 14px;border:1.5px solid var(--line);border-radius:12px;margin:8px 0;cursor:pointer;min-height:50px;background:var(--card)}
+.ex-opt{display:flex;gap:12px;align-items:center;padding:7px 12px;border:1.5px solid var(--line);border-radius:10px;margin:6px 0;cursor:pointer;min-height:42px;background:var(--card)}
 .ex-opt input{width:20px;height:20px;margin:0;flex:none;accent-color:var(--qa)}
 .ex-opt:has(input:checked){border-color:var(--qa);background:color-mix(in srgb,var(--qa) 8%,var(--card))}
 .ex-tf{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0 10px}
 .ex .ex-ok{border-color:var(--okc)!important;background:var(--okb)!important}
 .ex .ex-bad{border-color:var(--bdc)!important;background:var(--bdb)!important}
-.ex-m{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;align-items:center;margin:8px 0;padding:8px 12px;border:1.5px solid var(--line);border-radius:12px}
-.ex-fill{line-height:2.7}.ex-gap{width:auto!important;min-height:38px!important;padding:4px 8px!important;margin:0 3px}
+.ex-m{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;align-items:center;margin:5px 0;padding:4px 4px 4px 12px;border:1.5px solid var(--line);border-radius:10px}
+.ex-fill{line-height:1.8}.ex-gap{width:auto!important;min-height:32px!important;padding:2px 6px!important;margin:2px 3px;font-size:15px!important;vertical-align:middle}
 .ex-row{display:flex;gap:10px;align-items:center}.ex-row input{max-width:240px}
 .ex-ord{padding-left:1.6em;margin:8px 0}
-.ex-ord li{display:flex;gap:10px;align-items:center;border:1.5px solid var(--line);border-radius:12px;padding:6px 6px 6px 12px;margin:6px 0;background:var(--card)}
+.ex-ord li{display:flex;gap:10px;align-items:center;border:1.5px solid var(--line);border-radius:10px;padding:4px 4px 4px 12px;margin:5px 0;background:var(--card)}
 .ex-oi{flex:1}.ex-ob{display:flex;gap:4px;flex:none}
-.ex-ob button{width:44px;height:40px;border:1.5px solid var(--line);border-radius:10px;background:var(--soft);font-size:18px;cursor:pointer;color:var(--qa)}
+.ex-ob button{width:40px;height:34px;border:1.5px solid var(--line);border-radius:10px;background:var(--soft);font-size:18px;cursor:pointer;color:var(--qa)}
 .ex-ob button:disabled{opacity:.35;cursor:default}
 .ex-open{min-height:140px;resize:vertical;line-height:1.5}
 .ex-given{background:var(--soft);border-radius:10px;padding:10px 14px;margin:0 0 12px}
@@ -162,6 +162,9 @@
 .ex .dd-z.ex-ok{border:2.5px solid #1a7f37!important;background:#e8f5ec!important}.ex .dd-z.ex-bad{border:2.5px solid #c1121f!important;background:#fdecee!important}
 .ex-dnd.lk .dd-z{cursor:default}
 .ex .ex-qshuf[hidden]{display:none!important}
+.ex-ct th,.ex-ct td{white-space:nowrap}.ex-ct tbody th{text-align:left;white-space:normal;min-width:170px;max-width:240px;font-size:14px}.ex .ex-ct input.ex-ci{width:92px;min-width:0;min-height:34px!important;padding:3px 6px!important;text-align:center;font-size:15px!important}.ex-ct .ex-tg{height:34px}.ex-ct td.ex-giv{background:var(--soft);font-weight:700}.ex-ct [hidden],.ex-scroll[hidden],.ex-ctmsg[hidden]{display:none!important}
+.ex-ctr td,.ex-ctr th{min-width:60px}.ex-cntw input,.ex-fields input[inputmode=numeric]{max-width:200px}
+.ex-ord2{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:10px 0}.ex-ord2>span{flex-basis:100%;font-weight:600;font-size:15px}.ex-ord2 label{display:inline-flex;gap:4px;align-items:center}.ex .ex-ord2 select{width:auto;min-width:62px;font-weight:700}
 .ex .ex-dnd.dd-eq .dd-it img{height:46px;width:auto;max-height:none;object-fit:contain}.ex .ex-dnd.dd-eq .dd-in img{height:100%;width:auto;max-width:100%;object-fit:contain}
 .dd-ghost{position:fixed;z-index:1000;pointer-events:none;transform:translate(-50%,-50%) rotate(-2deg);padding:6px 12px;border:2px solid var(--qa);border-radius:8px;background:var(--card);color:var(--ink);font-weight:600;font-size:16px;line-height:1.2;box-shadow:0 8px 20px rgba(0,0,0,.25);opacity:.95}.dd-ghost.im{padding:3px}
 .ex-hot .hs-tasks{display:flex;flex-direction:column;gap:6px;margin:0 0 10px}
@@ -363,6 +366,44 @@ const LIB = (function () {
       rows.push({ ins: vars.map(v => env[v]), outs: cols.map(c => evalE(c.ast, env)) });
     }
     return { vars, vh: vars.map(vHtml), cols, rows };
+  }
+  /* ---------- κατάτμηση αυτοδύναμου πακέτου IPv4 ---------- */
+  const FRAG_ROWS = { hl: 'Μήκος επικεφαλίδας (λέξεις των 32 bit)', tot: 'Συνολικό μήκος (bytes)', data: 'Μήκος δεδομένων (bytes)', id: 'Αναγνώριση', df: 'DF (σημαία)', mf: 'MF (σημαία)', off: 'Σχετική θέση τμήματος (οκτάδες byte)' };
+  const hexNorm = s => String(s == null ? '' : s).trim().toUpperCase().replace(/^0X/, '').replace(/^0+(?=.)/, '');
+  function fragCalc(q) {
+    const H = Number(q.hdr) || 20, M = Number(q.mtu), V = Number(q.dlen);
+    if (!(H >= 20 && H <= 60 && H % 4 === 0)) return { err: 'Η επικεφαλίδα πρέπει να είναι από 20 έως 60 bytes και πολλαπλάσιο του 4.' };
+    const D = q.lenKind === 'total' ? V - H : V;
+    if (!(D > 0) || !Number.isInteger(D)) return { err: 'Δώσε έγκυρο μήκος για το αρχικό πακέτο.' };
+    if (!(M >= H + 8)) return { err: 'Το MTU πρέπει να χωρά την επικεφαλίδα και τουλάχιστον 8 bytes δεδομένων.' };
+    const md = Math.floor((M - H) / 8) * 8, n = Math.ceil(D / md);
+    if (n > 12) return { err: `Βγαίνουν ${n} τμήματα· το όριο είναι 12.` };
+    const id = String(q.ident || '').trim(), fr = [];
+    for (let i = 0; i < n; i++) { const d = i < n - 1 ? md : D - md * (n - 1); fr.push({ hl: H / 4, tot: d + H, data: d, id, df: 0, mf: i < n - 1 ? 1 : 0, off: i * md / 8 }); }
+    return { H, M, D, tot0: D + H, md, n, fr, id };
+  }
+  /* ---------- τμήματα TCP ---------- */
+  const TCP_ROWS = { seq: 'Αριθμός σειράς', data: 'Μήκος δεδομένων (octets)', tot: 'Συνολικό μήκος τμήματος (octets)' };
+  const TLET = 'ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠ';
+  function tcpCalc(q) {
+    const isn = Number(q.isn) || 0;
+    if (q.mode === 'recv') {
+      const S = Number(q.seg), N = Number(q.nseg);
+      if (!(S > 0) || !(N >= 2 && N <= 16)) return { err: 'Δώσε μέγεθος τμήματος και πλήθος τμημάτων (2–16).' };
+      const arr = String(q.arr || '').split(/[^0-9]+/).filter(Boolean).map(Number);
+      if (!arr.length) return { err: 'Γράψε τη σειρά άφιξης των τμημάτων.' };
+      if (arr.some(k => k < 1 || k > N) || new Set(arr).size !== arr.length) return { err: `Η σειρά άφιξης πρέπει να έχει διαφορετικούς αριθμούς από 1 έως ${N}.` };
+      const rec = arr.map((k, j) => ({ L: TLET[j], k, seq: isn + (k - 1) * S, fin: k === N ? 1 : 0 }));
+      const order = rec.slice().sort((a, b) => a.k - b.k).map(r => r.L);
+      const ai = Math.min(arr.length, Math.max(1, Number(q.ackAt) || arr.length)), got = new Set(arr.slice(0, ai)); let m = 1; while (got.has(m)) m++;
+      return { mode: 'recv', S, N, isn, rec, order, ai, ackL: TLET[ai - 1], ack: isn + (m - 1) * S, all: arr.length === N };
+    }
+    const Lt = Number(q.L), M = Number(q.mss), H = Number(q.thdr) || 20;
+    if (!(Lt > 0) || !(M > 0)) return { err: 'Δώσε μήκος δεδομένων και μέγιστο μήκος δεδομένων τμήματος.' };
+    if (!(H >= 20 && H <= 60 && H % 4 === 0)) return { err: 'Η επικεφαλίδα TCP πρέπει να είναι 20–60 octets, πολλαπλάσιο του 4.' };
+    const n = Math.ceil(Lt / M); if (n > 12) return { err: `Βγαίνουν ${n} τμήματα· το όριο είναι 12.` };
+    const segs = []; for (let i = 0; i < n; i++) { const d = Math.min(M, Lt - i * M); segs.push({ seq: isn + i * M, data: d, tot: d + H }); }
+    return { mode: 'send', L: Lt, M, H, isn, n, segs, ackEnd: isn + Lt };
   }
   /* ---------- αριθμητικές πράξεις ---------- */
   const arithVal = r => { const a = parseVal(r.a, r.base), b = parseVal(r.b, r.base); if (a == null || b == null) return null; const v = r.op === '-' ? a - b : a + b; return v < 0 ? null : v; };
@@ -706,7 +747,7 @@ const LIB = (function () {
 .cc-hit{fill:transparent;cursor:crosshair}.cc-g .gb,.cc-g .gl,.cc-pin,.cc-term .gl,.cc-lb{pointer-events:none}.cc-body{fill:transparent;cursor:grab}
 .cc-g.sel .cc-body{fill:rgba(11,79,138,.08);stroke:#0b4f8a;stroke-dasharray:4 3}
 .cc-del{cursor:pointer}.cc-del circle{fill:#c1121f}.cc-del text{fill:#fff;font:700 12px sans-serif;text-anchor:middle;pointer-events:none}`;
-  return { ipToInt, intToIp, maskStr, prefixFromMask, analyze, divide, SUB_A, SUB_D, SUB_C, eqField, BASES, BSUB, parseVal, fmtVal, convAns, convEq, convSrc, parseExpr, evalE, renderE, vHtml, symHtml, symTxt, truthTable, arithAns, arithEq, arithScore, arithSrc, funcOf, minSOP, cubesHtml, checkExpr, checkCanon, canonHtml, circLayout, wireRoute, circPos, circExpr, GATES, geo, evalCirc, circCheck, circTable, drawCirc, CIRC_CSS, kmLayout, cubeOf, kmCheck, WDEV, WOPS, wOpsFor, wLabel, wSigs, wv, wEdge, simWave, drawWave, WAVE_CSS, regSim, cntSim, tLab };
+  return { ipToInt, intToIp, maskStr, prefixFromMask, analyze, divide, SUB_A, SUB_D, SUB_C, eqField, BASES, BSUB, parseVal, fmtVal, convAns, convEq, convSrc, parseExpr, evalE, renderE, vHtml, symHtml, symTxt, truthTable, FRAG_ROWS, hexNorm, fragCalc, TCP_ROWS, TLET, tcpCalc, arithAns, arithEq, arithScore, arithSrc, funcOf, minSOP, cubesHtml, checkExpr, checkCanon, canonHtml, circLayout, wireRoute, circPos, circExpr, GATES, geo, evalCirc, circCheck, circTable, drawCirc, CIRC_CSS, kmLayout, cubeOf, kmCheck, WDEV, WOPS, wOpsFor, wLabel, wSigs, wv, wEdge, simWave, drawWave, WAVE_CSS, regSim, cntSim, tLab };
 });
 const EXAM = (function (root, E, opt) {
   opt = opt || {};
@@ -731,13 +772,26 @@ const EXAM = (function (root, E, opt) {
   if (QUIZ && S.themeToggle !== false && !opt.preview) { try { theme = localStorage.getItem('qz-theme') || theme; } catch (e) { } }
   const isDark = () => QUIZ && (theme === 'dark' || (theme === 'auto' && !!window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches));
   const applyTheme = () => { root.dataset.theme = isDark() ? 'dark' : 'light'; const b = root.querySelector('.ex-thb'); if (b) b.textContent = isDark() ? '☀ Φωτεινό' : '☾ Σκοτεινό'; };
-  const FIELD = t => ['match', 'fill', 'num', 'short', 'subnet', 'conv', 'truth', 'arith', 'comb', 'wave', 'reg', 'cnt', 'hot', 'dnd'].includes(t);
+  const FIELD = t => ['match', 'fill', 'num', 'short', 'subnet', 'conv', 'truth', 'arith', 'comb', 'wave', 'reg', 'cnt', 'hot', 'dnd', 'frag', 'tcp'].includes(t);
   /* ---------- εντοπισμός στην εικόνα ---------- */
   const HSC = ['#d62828', '#1f6feb', '#2a9d8f', '#e76f51', '#7b2cbf', '#c9a227', '#0a9396', '#6c757d'];
   const hsTasks = q => (q.tasks || []).filter(t => t && String(t.t || '').trim() && (t.rects || []).length);
   const hsPts = u => String(u == null ? '' : u).split(';').filter(Boolean).map(p => p.split(',').map(Number)).filter(p => p.length === 2 && p.every(isFinite));
   const hsIn = (p, r) => p[0] >= r.x && p[0] <= r.x + r.w && p[1] >= r.y && p[1] <= r.y + r.h;
   const hsOk = (t, u) => { const P = hsPts(u), Rs = t.rects || []; if (!P.length) return false; if (!t.all) return P.length === 1 && Rs.some(r => hsIn(P[0], r)); return P.length === Rs.length && Rs.every(r => P.filter(p => hsIn(p, r)).length === 1) && P.every(p => Rs.some(r => hsIn(p, r))); };
+  /* ---------- πίνακες στηλών (κατάτμηση / TCP) ---------- */
+  const numEq = e => u => filled(u) && String(u).replace(/\s/g, '') === String(e);
+  const ctC = n => Math.min(12, Math.max(n + 2, 5));
+  const fragRows = (q, F) => Object.keys(L.FRAG_ROWS).filter(k => (q.frows || { hl: 1, tot: 1, data: 1, df: 1, mf: 1, off: 1 })[k] && (k !== 'id' || F.id)).map(k => ({ k, label: L.FRAG_ROWS[k], vals: F.fr.map(f => f[k]), kind: k === 'df' || k === 'mf' ? 'flag' : k === 'id' ? 'hex' : 'num' }));
+  const tcpRows = (q, T) => Object.keys(L.TCP_ROWS).filter(k => (q.trows || { seq: 1 })[k]).map(k => ({ k, label: L.TCP_ROWS[k], vals: T.segs.map(f => f[k]), kind: 'num' }));
+  const isGiv = q => { const G = new Set(q.giv || []); return (k, c) => G.has(k + ':' + c); };
+  const colSpec = (rows, n, C, giv, unit) => { const out = []; rows.forEach(r => { for (let c = 0; c < C; c++) { if (c < n && giv(r.k, c)) continue; if (c < n) { const e = r.vals[c]; out.push({ r: r.k, c, label: `${r.label} · ${c + 1}ο ${unit}`, exp: String(e), eq: r.kind === 'hex' ? u => filled(u) && L.hexNorm(u) === L.hexNorm(e) : numEq(e) }); } else out.push({ r: r.k, c, extra: true, label: `${r.label} · ${c + 1}ο ${unit} (περιττό)`, exp: '', w: 1e-9, eq: u => !filled(u) }); } }); return out; };
+  const colTbl = (rows, n, C, giv, unit, R) => `<div class="ex-scroll"><table class="ex-tab ex-ct"><thead><tr><th></th>${[...Array(C).keys()].map(c => `<th data-col="${c}">${c + 1}ο ${unit}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr><th>${r.label}</th>${[...Array(C).keys()].map(c => { if (c < n && giv(r.k, c)) return `<td data-col="${c}" class="ex-giv">${esc(r.vals[c])}</td>`; const g = R.g++, al = esc(`${r.label}, ${c + 1}ο ${unit}`); return `<td data-col="${c}">${r.kind === 'flag' ? `<button type="button" class="ex-tg" data-g="${g}" data-v="" aria-label="${al}">–</button>` : `<input type="text" data-g="${g}" class="ex-ci" inputmode="${r.kind === 'hex' ? 'text' : 'numeric'}" autocomplete="off" spellcheck="false" aria-label="${al}">`}</td>`; }).join('')}</tr>`).join('')}</tbody></table></div>`;
+  const ctCols = x => { const b = x.closest('.ex-b'), t = b && b.querySelector('.ex-ct'); if (!t) return; const k = parseInt(String(x.value).trim(), 10), ok = k > 0; t.querySelectorAll('[data-col]').forEach(c => { c.hidden = !ok || +c.dataset.col >= k; }); t.closest('.ex-scroll').hidden = !ok; const m = b.querySelector('.ex-ctmsg'); if (m) m.hidden = ok; };
+  const fragStmt = (q, F) => `Αυτοδύναμο πακέτο IPv4 με ${q.lenKind === 'total' ? `συνολικό μήκος <b>${F.tot0}</b>` : `μήκος δεδομένων <b>${F.D}</b>`} bytes και επικεφαλίδα <b>${F.H}</b> bytes πρόκειται να διέλθει από δίκτυο με <b>MTU = ${F.M}</b> bytes. DF = 0${F.id ? `, Αναγνώριση = <b>${esc(F.id)}</b>` : ''}.`;
+  const tcpStmt = (q, T) => T.mode === 'recv' ? `Ο πίνακας δείχνει ορισμένα από τα πεδία της επικεφαλίδας των τμημάτων TCP που δέχθηκε ένας παραλήπτης, με τη σειρά που έφθασαν${T.all ? '' : ' (μπορεί να μην έχουν ληφθεί ακόμη όλα τα τμήματα)'}.` : `Ένας αποστολέας TCP πρέπει να στείλει δεδομένα συνολικού μήκους <b>${T.L}</b> octets. Τα δεδομένα χωρίζονται σε τμήματα με μέγιστο μήκος δεδομένων <b>${T.M}</b> octets· η επικεφαλίδα κάθε τμήματος έχει <b>${T.H}</b> octets. Ο αριθμός σειράς του πρώτου τμήματος είναι <b>${T.isn}</b>.`;
+  const tcpRecvTbl = T => `<div class="ex-scroll"><table class="ex-tab ex-ctr"><thead><tr><th></th>${T.rec.map(r => `<th>${r.L}</th>`).join('')}</tr></thead><tbody><tr><th>Αριθμός σειράς</th>${T.rec.map(r => `<td>${r.seq}</td>`).join('')}</tr><tr><th>Σημαία ελέγχου FIN</th>${T.rec.map(r => `<td>${r.fin}</td>`).join('')}</tr></tbody></table></div>`;
+  const tcpAsk = q => Object.assign({ size: 1, order: 1, n: 0, ack: 1 }, q.ask || {});
   const ddItems = q => (q.items || []).filter(it => it && typeof it === 'object' && it.id && (filled(it.t) || it.img));
   const ddZones = q => { const ids = ddItems(q).map(x => x.id); return (q.zones || []).filter(z => z && (z.ok || []).some(id => ids.includes(id))); };
   const ddName = (q, id) => { const it = ddItems(q).find(x => x.id === id); return it ? String(it.t || '').trim() || 'εικόνα' : ''; };
@@ -755,7 +809,7 @@ const EXAM = (function (root, E, opt) {
     if (o.rects) T.forEach((t, k) => (t.rects || []).forEach(r => { h += `<div class="rhr" style="left:${r.x}%;top:${r.y}%;width:${r.w}%;height:${r.h}%;border-color:${o.key ? '#1a5fb4' : HSC[k % HSC.length]}"><b style="background:${o.key ? '#1a5fb4' : HSC[k % HSC.length]}">${k + 1}</b></div>`; }));
     if (o.v) T.forEach((t, k) => { const ok = hsOk(t, o.v[k]); hsPts(o.v[k]).forEach(p => { h += `<div class="rhm ${ok ? 'ok' : 'no'}" style="left:${p[0]}%;top:${p[1]}%">${k + 1}</div>`; }); });
     return h + '</div>'; };
-  const TL = { tf: 'Σωστό / Λάθος', mc: 'Πολλαπλής επιλογής', match: 'Αντιστοίχιση', fill: 'Συμπλήρωση κενών', order: 'Σειρά', num: 'Αριθμητική', short: 'Σύντομη απάντηση', open: 'Ανοιχτή απάντηση', subnet: 'Διευθυνσιοδότηση IPv4', conv: 'Μετατροπές', truth: 'Πίνακας αληθείας', arith: 'Αριθμητικές πράξεις', comb: 'Συνδυαστικό κύκλωμα', hot: 'Εντοπισμός στην εικόνα', dnd: 'Σύρε και άφησε σε εικόνα', wave: 'Κυματομορφές', reg: 'Καταχωρητής ολίσθησης', cnt: 'Απαριθμητής' };
+  const TL = { tf: 'Σωστό / Λάθος', mc: 'Πολλαπλής επιλογής', match: 'Αντιστοίχιση', fill: 'Συμπλήρωση κενών', order: 'Σειρά', num: 'Αριθμητική', short: 'Σύντομη απάντηση', open: 'Ανοιχτή απάντηση', subnet: 'Διευθυνσιοδότηση IPv4', conv: 'Μετατροπές', truth: 'Πίνακας αληθείας', arith: 'Αριθμητικές πράξεις', comb: 'Συνδυαστικό κύκλωμα', hot: 'Εντοπισμός στην εικόνα', dnd: 'Σύρε και άφησε σε εικόνα', frag: 'Κατάτμηση πακέτου IPv4', tcp: 'Τμήματα TCP', wave: 'Κυματομορφές', reg: 'Καταχωρητής ολίσθησης', cnt: 'Απαριθμητής' };
   const KEY = 'exam.' + (E.id || 'x');
   let mem = null;
   const load = () => { if (opt.preview || QUIZ) return mem; try { return JSON.parse(localStorage.getItem(KEY)); } catch (e) { return null; } };
@@ -828,6 +882,10 @@ const EXAM = (function (root, E, opt) {
         if (pp.includes('circ')) out.push({ part: 'circ', w, exp: '', eq: u => { let d = null; try { d = JSON.parse(u || 'null'); } catch (e) { } return circFrac(L.circCheck(d, F), F); } });
         return out;
       }
+      case 'frag': { const F = L.fragCalc(q); if (F.err) return []; const out = []; if (q.askN) out.push({ label: 'Αριθμός τμημάτων', exp: String(F.n), eq: numEq(F.n) }); out.push(...colSpec(fragRows(q, F), F.n, q.askN ? ctC(F.n) : F.n, isGiv(q), 'τμήμα')); if (q.askTot) out.push({ label: 'Συνολικό μήκος αρχικού πακέτου (bytes)', exp: String(F.tot0), eq: numEq(F.tot0) }); return out; }
+      case 'tcp': { const T = L.tcpCalc(q); if (T.err) return []; const out = [];
+        if (T.mode === 'recv') { const a = tcpAsk(q); if (a.size) out.push({ label: 'Μέγεθος κάθε τμήματος (octets)', exp: String(T.S), eq: numEq(T.S) }); if (a.order) T.order.forEach((Lt, j) => out.push({ label: `Σωστή σειρά: ${j + 1}ο τμήμα`, exp: Lt, eq: u => u === Lt })); if (a.n) out.push({ label: 'Συνολικός αριθμός τμημάτων', exp: String(T.N), eq: numEq(T.N) }); if (a.ack) out.push({ label: `Αριθμός επιβεβαίωσης μετά το τμήμα ${T.ackL}`, exp: String(T.ack), eq: numEq(T.ack) }); return out; }
+        if (q.askN) out.push({ label: 'Αριθμός τμημάτων', exp: String(T.n), eq: numEq(T.n) }); out.push(...colSpec(tcpRows(q, T), T.n, q.askN ? ctC(T.n) : T.n, isGiv(q), 'τμήμα')); if (q.askAckEnd) out.push({ label: 'Αριθμός επιβεβαίωσης μετά το τελευταίο τμήμα', exp: String(T.ackEnd), eq: numEq(T.ackEnd) }); return out; }
       case 'dnd': return ddZones(q).map((z, k) => ({ label: `Κουτάκι ${k + 1}`, exp: z.ok.map(id => ddName(q, id)).filter(Boolean).join(' ή '), eq: u => !!u && z.ok.includes(u) }));
       case 'hot': return hsTasks(q).map((t, k) => ({ label: `${k + 1}. ${fmt(t.t)}`, exp: t.all ? `${(t.rects || []).length} περιοχές` : 'η σωστή περιοχή', eq: u => hsOk(t, u) }));
       case 'truth': { const T = L.truthTable(q); if (T.err) return []; const out = []; T.rows.forEach((row, r) => T.cols.forEach((c, ci) => out.push({ label: `Γραμμή ${r + 1}`, exp: T.sym ? L.symTxt(row.outs[ci]) : String(row.outs[ci]), eq: u => String(u) === String(row.outs[ci]) }))); return out; }
@@ -902,6 +960,22 @@ const EXAM = (function (root, E, opt) {
         });
         return h;
       }
+      case 'frag': { const F = L.fragCalc(q); if (F.err) return '<p class="ex-hint">Μη έγκυρα δεδομένα άσκησης.</p>'; const R = { g }; let h = q.stmt !== false ? `<p class="ex-given">${fragStmt(q, F)}</p>` : '';
+        if (q.askN) h += `<div class="ex-fields ex-cntw"><label><span>Σε πόσα τμήματα θα διασπαστεί;</span><input type="text" data-g="${R.g++}" class="ex-ncnt" inputmode="numeric" autocomplete="off"></label></div><p class="ex-hint ex-ctmsg">Γράψε πρώτα σε πόσα τμήματα θα διασπαστεί· ο πίνακας θα δείξει τόσες στήλες.</p>`;
+        h += colTbl(fragRows(q, F), F.n, q.askN ? ctC(F.n) : F.n, isGiv(q), 'τμήμα', R);
+        if (q.askTot) h += `<div class="ex-fields"><label><span>Συνολικό μήκος αρχικού πακέτου (bytes)</span><input type="text" data-g="${R.g++}" inputmode="numeric" autocomplete="off"></label></div>`;
+        g = R.g; return h + '<p class="ex-hint">Στα DF και MF πάτα για 0 ή 1.</p>'; }
+      case 'tcp': { const T = L.tcpCalc(q); if (T.err) return '<p class="ex-hint">Μη έγκυρα δεδομένα άσκησης.</p>'; const R = { g }; let h = q.stmt !== false ? `<p class="ex-given">${tcpStmt(q, T)}</p>` : '';
+        if (T.mode === 'recv') { const a = tcpAsk(q), num = (lb) => `<label><span>${lb}</span><input type="text" data-g="${R.g++}" inputmode="numeric" autocomplete="off"></label>`; h += tcpRecvTbl(T);
+          if (a.size) h += `<div class="ex-fields">${num('Μέγεθος κάθε τμήματος (octets)')}</div>`;
+          if (a.order) h += `<div class="ex-ord2"><span>Σωστή σειρά των τμημάτων που ελήφθησαν:</span>${T.order.map((x, j) => `<label><small>${j + 1}ο</small><select data-g="${R.g++}" aria-label="${j + 1}ο τμήμα"><option value="">–</option>${T.rec.map(r => `<option value="${r.L}">${r.L}</option>`).join('')}</select></label>`).join('')}</div>`;
+          if (a.n) h += `<div class="ex-fields">${num('Σε πόσα τμήματα έχει διασπαστεί συνολικά η πληροφορία;')}</div>`;
+          if (a.ack) h += `<div class="ex-fields">${num(`Μετά τη λήψη του τμήματος <b>${T.ackL}</b> ο παραλήπτης στέλνει τμήμα επιβεβαίωσης (ACK). Τι τιμή έχει το πεδίο Αριθμός επιβεβαίωσης;`)}</div>`;
+          g = R.g; return h; }
+        if (q.askN) h += `<div class="ex-fields ex-cntw"><label><span>Σε πόσα τμήματα θα χωριστούν τα δεδομένα;</span><input type="text" data-g="${R.g++}" class="ex-ncnt" inputmode="numeric" autocomplete="off"></label></div><p class="ex-hint ex-ctmsg">Γράψε πρώτα τον αριθμό των τμημάτων· ο πίνακας θα δείξει τόσες στήλες.</p>`;
+        h += colTbl(tcpRows(q, T), T.n, q.askN ? ctC(T.n) : T.n, isGiv(q), 'τμήμα', R);
+        if (q.askAckEnd) h += `<div class="ex-fields"><label><span>Αριθμός επιβεβαίωσης (ACK) που στέλνει ο παραλήπτης μετά το τελευταίο τμήμα</span><input type="text" data-g="${R.g++}" inputmode="numeric" autocomplete="off"></label></div>`;
+        g = R.g; return h; }
       case 'dnd': { const Z = ddZones(q), I = ddItems(q); if (!q.img || !Z.length || !I.length) return '<p class="ex-hint">Η ερώτηση δεν έχει ολοκληρωθεί.</p>';
         const ord = (P.items || I.map(x => x.id)).map(id => I.find(x => x.id === id)).filter(Boolean).concat(I.filter(x => !(P.items || []).includes(x.id) && P.items));
         return `<div class="ex-dnd"><div class="dd-pool" aria-label="Στοιχεία για σύρσιμο">${ord.map(it => `<button type="button" class="dd-it${it.img ? ' im' : ''}" data-id="${esc(it.id)}"${it.multi ? ' data-multi="1"' : ''} aria-label="${esc(it.t || 'εικόνα')}">${ddItemHtml(it)}</button>`).join('')}<span class="dd-ph">Σύρε εδώ για να το βγάλεις από το κουτάκι</span></div><div class="dd-wrap"><img src="${esc(q.img)}" alt="Εικόνα της ερώτησης" draggable="false">${Z.map((z, k) => `<div class="dd-z" data-g="${g++}" data-v="" data-zi="${k}" tabindex="0" role="button" aria-label="Κουτάκι ${k + 1}" style="left:${z.x}%;top:${z.y}%;width:${z.w}%;height:${z.h}%"><span class="dd-c"></span></div>`).join('')}</div><p class="ex-hint dd-msg">Σύρε κάθε στοιχείο στο σωστό κουτάκι της εικόνας (ή πάτα το στοιχείο και μετά το κουτάκι). Για αλλαγή, σύρε το ξανά· για να το βγάλεις, σύρε το πίσω στη λίστα.</p></div>`; }
@@ -1274,7 +1348,7 @@ const EXAM = (function (root, E, opt) {
       + qs.map((q, i) => { const P = st.perm[q.id] || (st.perm[q.id] = makePerm(q)); return `<section class="ex-card ex-q" data-i="${i}" data-id="${esc(q.id)}"><div class="ex-top"><span class="ex-n">${i + 1}</span><span class="ex-p">${nf(pts(q))} ${pts(q) === 1 ? 'μονάδα' : 'μονάδες'}${RETRY(q) && MAXA(q) === 2 ? ` · <span class="ex-r">2 προσπάθειες</span>` : ''}${q.type === 'open' ? ' · βαθμολογείται από τον καθηγητή' : ''}</span></div>${filled(q.text) ? `<div class="ex-t">${fmt(q.text)}</div>` : ''}${q.img && q.type !== 'hot' && q.type !== 'dnd' ? `<img src="${esc(q.img)}" alt="">` : ''}<div class="ex-b">${body(q, i, P)}</div>${RETRY(q) ? '<div class="ex-act"><button type="button" class="ex-btn2" data-act="check">Έλεγχος</button></div>' : ''}<div class="ex-fb" hidden></div></section>`; }).join('')
       + (CARDS ? '<div class="ex-nav"><button type="button" class="ex-btn2" data-step="-1">← Προηγούμενη</button><span class="ex-pos"></span><button type="button" class="ex-btn2" data-step="1">Επόμενη →</button></div>' : '')
       + `<section class="ex-card ex-center ex-end"><p id="exLeft" class="ex-hint"></p>${st.quizDone ? '' : `<button type="button" class="ex-btn" data-act="submit">${QUIZ ? 'Τέλος — δες τη βαθμολογία' : 'Υποβολή γραπτού'}</button>`}<div class="ex-qres"></div></section>` + gear;
-    qs.forEach((q, i) => { const el = cardEl(i); if (q.type === 'order') el.querySelector('.ex-ord').innerHTML = ordHtml(q, st.perm[q.id]); el.querySelectorAll('.ex-circ').forEach(c => circEditor(c, q)); el.querySelectorAll('.ex-km').forEach(c => kmEditor(c, q)); el.querySelectorAll('.ex-wv').forEach(c => wvEditor(c, q)); el.querySelectorAll('.ex-hot').forEach(c => hsEditor(c, q)); el.querySelectorAll('.ex-dnd').forEach(c => ddEditor(c, q)); apply(q, el, st.ans[q.id]); cyApply(q, el); showAtt(q, el); });
+    qs.forEach((q, i) => { const el = cardEl(i); if (q.type === 'order') el.querySelector('.ex-ord').innerHTML = ordHtml(q, st.perm[q.id]); el.querySelectorAll('.ex-circ').forEach(c => circEditor(c, q)); el.querySelectorAll('.ex-km').forEach(c => kmEditor(c, q)); el.querySelectorAll('.ex-wv').forEach(c => wvEditor(c, q)); el.querySelectorAll('.ex-hot').forEach(c => hsEditor(c, q)); el.querySelectorAll('.ex-dnd').forEach(c => ddEditor(c, q)); apply(q, el, st.ans[q.id]); cyApply(q, el); el.querySelectorAll('.ex-ncnt').forEach(ctCols); showAtt(q, el); });
     prog(); if (CARDS) go(cur); if (st.quizDone) quizResult(); applyTheme();
     if (!QUIZ && Number(S.duration) > 0 && st.startedAt) { tick(); timerId = setInterval(tick, 1000); }
   }
@@ -1554,6 +1628,15 @@ ${L.CIRC_CSS.replace(/\.cc-svg\{[^}]*\}/, '')}
       });
       return h;
     }
+    if (q.type === 'frag' || q.type === 'tcp') {
+      const F = q.type === 'frag' ? L.fragCalc(q) : L.tcpCalc(q); if (F.err) return ''; const sp = spec(q, P), giv = isGiv(q), cell = (u, f) => { const ok = f.eq(u); return `<td class="${ok ? 'cok' : 'cbad'}">${filled(u) ? esc(u) : '–'}${ok ? '' : ` <span class="mu">(${esc(f.exp)})</span>`}</td>`; };
+      let h = q.stmt !== false ? `<p class="rtx">${q.type === 'frag' ? fragStmt(q, F) : tcpStmt(q, F)}</p>` : '';
+      if (q.type === 'tcp' && F.mode === 'recv') h += tcpRecvTbl(F).replace('ex-tab ex-ctr', 'rt').replace('<div class="ex-scroll">', '<div>');
+      const rows = q.type === 'frag' ? fragRows(q, F) : F.mode === 'send' ? tcpRows(q, F) : [], n = q.type === 'frag' ? F.n : F.n;
+      if (rows.length) h += `<table class="rt" style="width:auto"><tr><th></th>${[...Array(n).keys()].map(c => `<th>${c + 1}ο τμήμα</th>`).join('')}</tr>${rows.map(r => `<tr><th style="text-align:left">${r.label}</th>${[...Array(n).keys()].map(c => { if (giv(r.k, c)) return `<td class="mu">${esc(r.vals[c])}</td>`; const i = sp.findIndex(f => f.r === r.k && f.c === c); return cell(v[i], sp[i]); }).join('')}</tr>`).join('')}</table>`;
+      const xs = sp.map((f, i) => ({ f, u: v[i] })).filter(x => x.f.extra && filled(x.u)); if (xs.length) h += `<p class="rnote bad">Ο μαθητής συμπλήρωσε και περιττές στήλες (${[...new Set(xs.map(x => x.f.c + 1))].join(', ')}).</p>`;
+      const others = sp.map((f, i) => ({ f, u: v[i] })).filter(x => x.f.r == null); if (others.length) h += `<table class="rt"><tr><th>Ζητούμενο</th><th>Απάντηση μαθητή</th><th>Σωστή</th><th></th></tr>${others.map(x => `<tr><td>${x.f.label}</td><td>${filled(x.u) ? esc(x.u) : '<span class="mu">—</span>'}</td><td class="mu">${esc(x.f.exp)}</td><td>${yes(x.f.eq(x.u))}</td></tr>`).join('')}</table>`;
+      return h + (rows.length ? '<p class="rnote">Σε παρένθεση η σωστή τιμή στα λάθος κελιά· τα γκρίζα κελιά δόθηκαν συμπληρωμένα.</p>' : ''); }
     if (q.type === 'dnd') { const Z = ddZones(q), sp = spec(q, P), nm = id => fmt(ddName(q, id)); return ddShow(q, { v }) + `<table class="rt"><tr><th>Κουτάκι</th><th>Απάντηση μαθητή</th><th>Σωστή</th><th></th></tr>${Z.map((z, k) => { const u = v[k], ok = sp[k].eq(u); return `<tr><td>${k + 1}</td><td class="${ok ? 'cok' : 'cbad'}">${u ? nm(u) : '<span class="mu">—</span>'}</td><td class="mu">${z.ok.map(nm).filter(Boolean).join(' ή ')}</td><td>${yes(ok)}</td></tr>`; }).join('')}</table>`; }
     if (q.type === 'hot') { const T = hsTasks(q); return hsShow(q, { rects: true, v }) + `<table class="rt"><tr><th>Ζητούμενο</th><th>Σημεία μαθητή</th><th></th></tr>${T.map((t, k) => `<tr><td>${k + 1}. ${fmt(t.t)}</td><td>${hsPts(v[k]).length || '—'}${t.all ? ` από ${(t.rects || []).length}` : ''}</td><td>${yes(hsOk(t, v[k]))}</td></tr>`).join('')}</table><p class="rnote">Διακεκομμένα πλαίσια: οι σωστές περιοχές · κύκλοι: τα σημεία του μαθητή (πράσινο σωστό, κόκκινο λάθος).</p>`; }
     if (q.type === 'truth') {
@@ -1602,6 +1685,17 @@ ${L.CIRC_CSS.replace(/\.cc-svg\{[^}]*\}/, '')}
           break; }
         case 'conv': h = (q.rows || []).filter(r => L.convAns(r) != null).map(r => `<p class="rans">(${esc(L.convSrc(r))})<sub>${L.BSUB[r.from]}</sub> = (${blank(200, esc(L.convAns(r)))})<sub>${L.BSUB[r.to]}</sub></p>`).join(''); break;
         case 'arith': h = `<div class="rars">${(q.rows || []).filter(r => L.arithAns(r) != null).map(r => `<div class="rar"><div>${esc(L.arithSrc(r.a))}</div><div>${r.op === '-' ? '−' : '+'} ${esc(L.arithSrc(r.b))}</div><div class="rarl">${key ? `<span class="rkey">${esc(L.arithAns(r))}</span>` : '&nbsp;'}</div><span class="rarb">(${L.BSUB[r.base]})</span></div>`).join('')}</div>`; break;
+        case 'frag': case 'tcp': { const F = q.type === 'frag' ? L.fragCalc(q) : L.tcpCalc(q); if (F.err) break; const giv = isGiv(q);
+          h = q.stmt !== false ? `<p class="rans">${q.type === 'frag' ? fragStmt(q, F) : tcpStmt(q, F)}</p>` : '';
+          if (q.type === 'tcp' && F.mode === 'recv') { const a = tcpAsk(q); h += tcpRecvTbl(F).replace('ex-tab ex-ctr', 'rt" style="width:auto').replace('<div class="ex-scroll">', '<div>'); const ln = (t, val) => `<p class="rans">${t} ${blank(160, key ? val : null)}</p>`;
+            if (a.size) h += ln('Μέγεθος κάθε τμήματος (octets):', F.S); if (a.order) h += ln('Σωστή σειρά των τμημάτων:', F.order.join(', ')); if (a.n) h += ln('Συνολικός αριθμός τμημάτων:', F.N); if (a.ack) h += ln(`Αριθμός επιβεβαίωσης μετά τη λήψη του τμήματος ${F.ackL}:`, F.ack); break; }
+          const rows = q.type === 'frag' ? fragRows(q, F) : tcpRows(q, F), C = q.askN && !key ? Math.max(F.n + 1, 4) : F.n;
+          if (q.askN) h += `<p class="rans">${q.type === 'frag' ? 'Σε πόσα τμήματα θα διασπαστεί;' : 'Σε πόσα τμήματα θα χωριστούν τα δεδομένα;'} ${blank(80, key ? F.n : null)}</p>`;
+          h += `<table class="rt" style="width:auto"><tr><th></th>${[...Array(C).keys()].map(c => `<th style="min-width:62px">${q.askN && !key && c ? '…' : `${c + 1}ο τμήμα`}</th>`).join('')}</tr>${rows.map(r => `<tr><td>${r.label}</td>${[...Array(C).keys()].map(c => c < F.n && giv(r.k, c) ? `<td><b>${esc(r.vals[c])}</b></td>` : box(key && c < F.n ? esc(r.vals[c]) : null)).join('')}</tr>`).join('')}</table>`;
+          if (q.askN && !key) h += '<p class="rnote">Χρησιμοποίησε όσες στήλες χρειάζονται.</p>';
+          if (q.type === 'frag' && q.askTot) h += `<p class="rans">Συνολικό μήκος αρχικού πακέτου (bytes): ${blank(120, key ? F.tot0 : null)}</p>`;
+          if (q.type === 'tcp' && q.askAckEnd) h += `<p class="rans">Αριθμός επιβεβαίωσης μετά το τελευταίο τμήμα: ${blank(120, key ? F.ackEnd : null)}</p>`;
+          break; }
         case 'dnd': { const I = ddItems(q); h = ddShow(q, { key, paper: true }) + `<p class="rnote">${key ? 'Σε κάθε κουτάκι η σωστή απάντηση.' : 'Γράψε σε κάθε κουτάκι το γράμμα του σωστού στοιχείου.'}${I.some(x => x.multi) ? ' Τα στοιχεία με (*) μπορούν να μπουν σε περισσότερα κουτάκια.' : ''}</p><div class="rdi">${I.map((it, j) => `<span><b>${DLET[j] || j + 1}.</b> ${it.img ? `<img src="${esc(it.img)}" alt="">` : ''}${it.img && it.t ? `<small>${fmt(it.t)}</small>` : fmt(it.t)}${it.multi ? ' (*)' : ''}</span>`).join('')}</div>`; break; }
         case 'hot': { const T = hsTasks(q); h = hsShow(q, { rects: key, key: true }) + `<p class="rnote">${key ? 'Οι σωστές περιοχές, με τον αριθμό του ζητούμενου.' : 'Γράψε πάνω στη φωτογραφία τον αριθμό κάθε ζητούμενου, στο σωστό σημείο, και κύκλωσέ τον.'}</p><ol class="rmc" style="list-style:decimal;padding-left:1.4em">${T.map(t => `<li>${fmt(t.t)}${t.all ? ` (${(t.rects || []).length} σημεία)` : ''}</li>`).join('')}</ol>`; break; }
         case 'truth': { const T = L.truthTable(q); if (T.err) break; h = `<table class="rt" style="width:auto"><tr>${T.vh.map(x => `<th>${x}</th>`).join('')}${T.cols.map((c, ci) => `<th style="min-width:${T.sym ? 130 : 70}px">${colHead(q, c, ci, T.cols.length)}</th>`).join('')}</tr>${T.rows.map(r => `<tr>${r.ins.map(x => `<td>${x}</td>`).join('')}${r.outs.map(o => box(key ? (T.sym ? L.symHtml(o) : o) : null)).join('')}</tr>`).join('')}</table>${T.sym && !key ? `<p class="rnote">Σε κάθε γραμμή γράψε 0, 1 ή την είσοδο που περνά στην έξοδο (${T.oth.map(L.vHtml).join(', ')}).</p>` : ''}`; break; }
@@ -1721,6 +1815,7 @@ ${L.CIRC_CSS.replace(/\.cc-svg\{[^}]*\}/, '')}
     if (e.target.classList.contains('ex-cyd')) { const c = e.target, ch = String(c.value || '').slice(-1); c.value = /[01]/.test(ch) ? ch : ''; cySave(c); if (c.value && e.type === 'input') { const C = [...c.closest('.ex-cy').querySelectorAll('.ex-cyd')], k = C.indexOf(c); if (C[k - 1]) { C[k - 1].focus(); C[k - 1].select(); } } return; }
     if (e.target.classList.contains('ex-ard')) { const c = e.target, x = c.closest('.ex-arg').querySelector('[data-ar]'), b = x.dataset.ar, ok = b === '16' ? /[0-9A-F]/ : b === '8' ? /[0-7]/ : b === '10' ? /[0-9]/ : /[01]/; const ch = String(c.value || '').toUpperCase().slice(-1); c.value = ok.test(ch) ? ch : ''; arSync(c);
       if (c.value && e.type === 'input') { const C = arCells(x), k = C.indexOf(c), R = C[k + 1], Lf = C[k - 1]; const nx = Lf && !Lf.value ? Lf : R && !R.value ? R : Lf || null; if (nx) { nx.focus(); nx.select(); } } }
+    if (e.target.classList.contains('ex-ncnt')) ctCols(e.target);
     if (e.target.dataset && 'expr' in e.target.dataset) exprPrev(e.target);
     autosave(el);
   };
